@@ -126,11 +126,10 @@
     .header-tel:hover{background:#fff;border-color:#fff;color:var(--navy)}
     .header-tel:hover .lbl{color:#5b6b7f}
     .header-tel:hover svg{color:var(--blue)}
-    .nav-toggle{display:none;width:42px;height:42px;border:1px solid rgba(255,255,255,.22);border-radius:2px;place-items:center;color:#fff}
-    .nav-toggle span{display:block;width:17px;height:1.5px;background:currentColor;transition:.2s}
-    .nav-toggle span+span{margin-top:5px}
-    .nav-toggle[aria-expanded="true"] span:first-child{transform:translateY(3.2px) rotate(45deg)}
-    .nav-toggle[aria-expanded="true"] span:last-child{transform:translateY(-3.2px) rotate(-45deg)}
+    .nav-toggle{display:none;width:42px;height:42px;border:1px solid rgba(255,255,255,.22);border-radius:2px;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:#fff}
+    .nav-toggle span{display:block;width:17px;height:1.6px;background:currentColor;transition:transform .2s}
+    .nav-toggle[aria-expanded="true"] span:first-child{transform:translateY(2.8px) rotate(45deg)}
+    .nav-toggle[aria-expanded="true"] span:last-child{transform:translateY(-2.8px) rotate(-45deg)}
 
     /* ---------- hero ---------- */
     .hero{position:relative;overflow:hidden;background:var(--navy);color:#fff;padding:calc(72px + clamp(40px,6vw,72px)) 0 0}
@@ -390,7 +389,7 @@
       .nav a{padding:15px 2px;font-size:15.5px;border-bottom:1px solid rgba(255,255,255,.07);color:rgba(255,255,255,.82)}
       .nav a::after{display:none}
       .nav a.is-active{color:var(--cyan-light)}
-      .nav-toggle{display:grid}
+      .nav-toggle{display:flex}
       .header-tel{margin-left:auto}
       .hero-inner{grid-template-columns:1fr;gap:30px}
       .hero-media{order:2}
