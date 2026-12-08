@@ -221,13 +221,13 @@
       mask-image:radial-gradient(120% 90% at 20% 0%,#000 20%,transparent 80%)}
     .process .wrap{position:relative;z-index:2}
     .process-steps{display:grid;grid-template-columns:repeat(5,1fr);margin-top:clamp(36px,5vw,54px);border-top:1px solid rgba(255,255,255,.15)}
-    .step{position:relative;padding:30px 22px 0 0;border-right:1px solid rgba(255,255,255,.08)}
+    .step{position:relative;display:flex;flex-direction:column;padding:30px 22px 0 0;border-right:1px solid rgba(255,255,255,.08)}
     .step:last-child{border-right:0;padding-right:0}
     .step::before{content:"";position:absolute;top:-1px;left:0;width:32px;height:2px;background:var(--cyan-light)}
     .step-no{font-family:var(--mono);font-size:11.5px;font-weight:700;letter-spacing:.14em;color:var(--cyan-light)}
     .step h3{margin-top:15px;font-size:16.5px;font-weight:700;letter-spacing:-.025em;line-height:1.45}
     .step p{margin-top:10px;font-size:12.5px;line-height:1.8;color:rgba(222,233,245,.58)}
-    .step-tag{display:block;margin-top:16px;padding-top:9px;border-top:1px solid rgba(255,255,255,.1);font-size:10.5px;letter-spacing:.06em;color:rgba(222,233,245,.4)}
+    .step-tag{display:block;margin-top:auto;padding-top:9px;border-top:1px solid rgba(255,255,255,.1);font-size:10.5px;letter-spacing:.06em;color:rgba(222,233,245,.4)}
     .checkpoint{display:grid;grid-template-columns:210px 1fr;gap:24px;align-items:center;margin-top:clamp(36px,4.6vw,52px);padding:24px 28px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.035)}
     .checkpoint h3{font-size:12px;font-weight:700;letter-spacing:.06em;line-height:1.6;color:rgba(255,255,255,.72)}
     .checkpoint h3 span{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--cyan-light);margin-bottom:5px}
@@ -271,6 +271,15 @@
     .photo-cap{display:flex;align-items:center;gap:8px;min-height:39px;padding:9px 11px;border-top:1px solid #EDF1F6;font-size:12px;font-weight:500;line-height:1.4;color:#37475c}
     .photo-cap i{flex:none;width:4px;height:4px;background:var(--cyan);border-radius:50%}
     .photo-cap span{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+    .photo-cap{flex-direction:column;align-items:flex-start;gap:3px}
+    .photo-cap .cap-line{display:flex;align-items:center;gap:8px;width:100%;min-width:0}
+    .photo-site{display:none;width:100%;font-size:10.5px;font-weight:500;color:var(--muted);letter-spacing:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+    .site-groups.is-filtered{display:grid;grid-template-columns:repeat(auto-fill,minmax(206px,1fr));gap:13px}
+    .site-groups.is-filtered .site-group{display:contents}
+    .site-groups.is-filtered .group-head{display:none}
+    .site-groups.is-filtered .photo-grid{display:contents}
+    .site-groups.is-filtered .photo-site{display:block}
+    .site-groups.is-filtered .photo-cap{min-height:52px}
     .more-wrap{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:clamp(34px,4vw,48px)}
     .btn-more{height:54px;padding:0 28px;border:1px solid var(--navy);border-radius:2px;background:transparent;font-size:14px;font-weight:700;color:var(--navy);gap:10px;display:inline-flex;align-items:center;transition:.2s}
     .btn-more span{font-size:12.5px;font-weight:500;color:var(--muted);transition:.2s}
@@ -694,37 +703,37 @@
             <img src="work_83.jpg" alt="카페 노출 천정 4WAY 노출배관" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>카페 노출 천정 4WAY · 노출배관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>카페 노출 천정 4WAY · 노출배관</span></span><span class="photo-site">최근 · 카페 노출배관 · 오피스·옥상 멀티</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_84.jpg" data-cap="카페 노출 천정 1WAY 시스템에어컨 노출배관 시공" data-title="카페 노출 천정 1WAY · 노출배관" data-stage="천정·노출배관·점검" data-date="최근" data-site="카페 노출배관 · 오피스·옥상 멀티" aria-label="카페 노출 천정 1WAY 시스템에어컨 노출배관 시공 — 크게 보기">
             <img src="work_84.jpg" alt="카페 노출 천정 1WAY 노출배관" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>카페 노출 천정 1WAY · 노출배관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>카페 노출 천정 1WAY · 노출배관</span></span><span class="photo-site">최근 · 카페 노출배관 · 오피스·옥상 멀티</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_82.jpg" data-cap="카페 4WAY 천정형 시스템에어컨 매립 완공" data-title="카페 4WAY 천정형 완공" data-stage="실내기·실외기 완공" data-date="최근" data-site="카페 노출배관 · 오피스·옥상 멀티" aria-label="카페 4WAY 천정형 시스템에어컨 매립 완공 — 크게 보기">
             <img src="work_82.jpg" alt="카페 4WAY 천정형 매립 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>카페 4WAY 천정형 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>카페 4WAY 천정형 완공</span></span><span class="photo-site">최근 · 카페 노출배관 · 오피스·옥상 멀티</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_79.jpg" data-cap="오피스 통창 천정 4WAY 시스템에어컨 완공" data-title="오피스 통창 · 4WAY 완공" data-stage="실내기·실외기 완공" data-date="최근" data-site="카페 노출배관 · 오피스·옥상 멀티" aria-label="오피스 통창 천정 4WAY 시스템에어컨 완공 — 크게 보기">
             <img src="work_79.jpg" alt="오피스 통창 4WAY 천정형 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>오피스 통창 · 4WAY 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>오피스 통창 · 4WAY 완공</span></span><span class="photo-site">최근 · 카페 노출배관 · 오피스·옥상 멀티</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_80.jpg" data-cap="옥상 LG MULTI V SUPER 5 대형 멀티 실외기 설치 완공" data-title="옥상 LG MULTI V SUPER 5 완공" data-stage="실내기·실외기 완공" data-date="최근" data-site="카페 노출배관 · 오피스·옥상 멀티" aria-label="옥상 LG MULTI V SUPER 5 대형 멀티 실외기 설치 완공 — 크게 보기">
             <img src="work_80.jpg" alt="옥상 LG MULTI V SUPER 5 실외기" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 LG MULTI V SUPER 5 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 LG MULTI V SUPER 5 완공</span></span><span class="photo-site">최근 · 카페 노출배관 · 오피스·옥상 멀티</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_81.jpg" data-cap="옥상 멀티 실외기 일렬 배치 및 배관 케이싱 마감" data-title="옥상 멀티 실외기 · 배관 케이싱" data-stage="실내기·실외기 완공" data-date="최근" data-site="카페 노출배관 · 오피스·옥상 멀티" aria-label="옥상 멀티 실외기 일렬 배치 및 배관 케이싱 마감 — 크게 보기">
             <img src="work_81.jpg" alt="옥상 멀티 실외기 일렬·배관 케이싱" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 멀티 실외기 · 배관 케이싱</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 멀티 실외기 · 배관 케이싱</span></span><span class="photo-site">최근 · 카페 노출배관 · 오피스·옥상 멀티</span></span>
           </button>
         </div>
       </article>
@@ -740,43 +749,43 @@
             <img src="work_85.jpg" alt="목조주택 외벽 타이벡 수직 선배관" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>목조주택 외벽 수직 입상</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>목조주택 외벽 수직 입상</span></span><span class="photo-site">2026.05 · 목조주택 선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_86.jpg" data-cap="목조주택 천장 장선 관통 드레인·통신선 선배관" data-title="목조 장선 관통 · 드레인 선배관" data-stage="외벽·목조주택" data-date="2026.05" data-site="목조주택 선배관" aria-label="목조주택 천장 장선 관통 드레인·통신선 선배관 — 크게 보기">
             <img src="work_86.jpg" alt="목조주택 장선 관통 드레인·통신선" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>목조 장선 관통 · 드레인 선배관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>목조 장선 관통 · 드레인 선배관</span></span><span class="photo-site">2026.05 · 목조주택 선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_87.jpg" data-cap="목조주택 장선 내부 보온 동관 선배관 시공" data-title="목조 장선 내부 보온 동관" data-stage="외벽·목조주택" data-date="2026.05" data-site="목조주택 선배관" aria-label="목조주택 장선 내부 보온 동관 선배관 시공 — 크게 보기">
             <img src="work_87.jpg" alt="목조주택 장선 내부 보온 동관" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>목조 장선 내부 보온 동관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>목조 장선 내부 보온 동관</span></span><span class="photo-site">2026.05 · 목조주택 선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_89.jpg" data-cap="목조주택 천장 분기 배관·드레인 보온 마감" data-title="목조 천장 분기 배관 · 드레인 보온" data-stage="외벽·목조주택" data-date="2026.05" data-site="목조주택 선배관" aria-label="목조주택 천장 분기 배관·드레인 보온 마감 — 크게 보기">
             <img src="work_89.jpg" alt="목조주택 천장 분기 배관 보온" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>목조 천장 분기 배관 · 드레인 보온</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>목조 천장 분기 배관 · 드레인 보온</span></span><span class="photo-site">2026.05 · 목조주택 선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_90.jpg" data-cap="목조주택 천장 관통 보온배관 시공" data-title="목조 천장 관통 보온배관" data-stage="외벽·목조주택" data-date="2026.05" data-site="목조주택 선배관" aria-label="목조주택 천장 관통 보온배관 시공 — 크게 보기">
             <img src="work_90.jpg" alt="목조주택 천장 관통 보온배관" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>목조 천장 관통 보온배관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>목조 천장 관통 보온배관</span></span><span class="photo-site">2026.05 · 목조주택 선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_91.jpg" data-cap="목조주택 골조 배관 위치 마킹 및 선배관" data-title="목조 골조 배관 마킹 · 선배관" data-stage="외벽·목조주택" data-date="2026.05" data-site="목조주택 선배관" aria-label="목조주택 골조 배관 위치 마킹 및 선배관 — 크게 보기">
             <img src="work_91.jpg" alt="목조주택 골조 배관 위치 마킹" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>목조 골조 배관 마킹 · 선배관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>목조 골조 배관 마킹 · 선배관</span></span><span class="photo-site">2026.05 · 목조주택 선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_88.jpg" data-cap="외벽 인출부 질소 압력 게이지 기밀 점검" data-title="외벽 인출부 질소 기밀 점검" data-stage="천정·노출배관·점검" data-date="2026.05" data-site="목조주택 선배관" aria-label="외벽 인출부 질소 압력 게이지 기밀 점검 — 크게 보기">
             <img src="work_88.jpg" alt="외벽 인출부 질소 압력 게이지" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>외벽 인출부 질소 기밀 점검</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>외벽 인출부 질소 기밀 점검</span></span><span class="photo-site">2026.05 · 목조주택 선배관</span></span>
           </button>
         </div>
       </article>
@@ -792,13 +801,13 @@
             <img src="work_92.jpg" alt="알폼 철근 벽체 407호 매립박스" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>알폼 407호 매립박스 · 드레인</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>알폼 407호 매립박스 · 드레인</span></span><span class="photo-site">2026.03 · 알폼 철근 벽체 매립박스</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_93.jpg" data-cap="알폼 철근 벽체 406호 매립박스·드레인 마감" data-title="알폼 406호 매립박스 · 드레인" data-stage="골조·선배관" data-date="2026.03" data-site="알폼 철근 벽체 매립박스" aria-label="알폼 철근 벽체 406호 매립박스·드레인 마감 — 크게 보기">
             <img src="work_93.jpg" alt="알폼 철근 벽체 406호 매립박스" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>알폼 406호 매립박스 · 드레인</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>알폼 406호 매립박스 · 드레인</span></span><span class="photo-site">2026.03 · 알폼 철근 벽체 매립박스</span></span>
           </button>
         </div>
       </article>
@@ -814,25 +823,25 @@
             <img src="work_94.jpg" alt="오피스 텍스 천정 4WAY 무풍 카세트" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>오피스 텍스 천정 · 4WAY 무풍</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>오피스 텍스 천정 · 4WAY 무풍</span></span><span class="photo-site">2026.01 · 삼성 무풍 4WAY · DVM S2 옥상</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_95.jpg" data-cap="석고보드 천정 삼성 무풍 4WAY 카세트 매립 완공" data-title="석고보드 천정 · 4WAY 무풍 매립" data-stage="실내기·실외기 완공" data-date="2026.01" data-site="삼성 무풍 4WAY · DVM S2 옥상" aria-label="석고보드 천정 삼성 무풍 4WAY 카세트 매립 완공 — 크게 보기">
             <img src="work_95.jpg" alt="석고보드 천정 4WAY 무풍 카세트" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>석고보드 천정 · 4WAY 무풍 매립</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>석고보드 천정 · 4WAY 무풍 매립</span></span><span class="photo-site">2026.01 · 삼성 무풍 4WAY · DVM S2 옥상</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_96.jpg" data-cap="옥상 삼성 DVM S2 대형 실외기 및 배관 트랩 마감" data-title="옥상 DVM S2 실외기 · 배관 트랩" data-stage="실내기·실외기 완공" data-date="2026.01" data-site="삼성 무풍 4WAY · DVM S2 옥상" aria-label="옥상 삼성 DVM S2 대형 실외기 및 배관 트랩 마감 — 크게 보기">
             <img src="work_96.jpg" alt="옥상 삼성 DVM S2 대형 실외기" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 DVM S2 실외기 · 배관 트랩</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 DVM S2 실외기 · 배관 트랩</span></span><span class="photo-site">2026.01 · 삼성 무풍 4WAY · DVM S2 옥상</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_97.jpg" data-cap="옥상 삼성 DVM S2 대형 멀티 실외기 3모듈 일렬 완공" data-title="옥상 DVM S2 3모듈 일렬 완공" data-stage="실내기·실외기 완공" data-date="2026.01" data-site="삼성 무풍 4WAY · DVM S2 옥상" aria-label="옥상 삼성 DVM S2 대형 멀티 실외기 3모듈 일렬 완공 — 크게 보기">
             <img src="work_97.jpg" alt="옥상 삼성 DVM S2 3모듈 실외기" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 DVM S2 3모듈 일렬 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 DVM S2 3모듈 일렬 완공</span></span><span class="photo-site">2026.01 · 삼성 무풍 4WAY · DVM S2 옥상</span></span>
           </button>
         </div>
       </article>
@@ -848,25 +857,25 @@
             <img src="work_98.jpg" alt="옥상 콘크리트 옹벽 매립박스 일렬" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 옹벽 전 세대 매립박스</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 옹벽 전 세대 매립박스</span></span><span class="photo-site">2025.10 · 옥상 옹벽 매립박스 · 외단열 선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_100.jpg" data-cap="알폼 매립박스·CD관·슬리브 시공" data-title="알폼 매립박스 · CD관 · 슬리브" data-stage="골조·선배관" data-date="2025.10" data-site="옥상 옹벽 매립박스 · 외단열 선배관" aria-label="알폼 매립박스·CD관·슬리브 시공 — 크게 보기">
             <img src="work_100.jpg" alt="알폼 매립박스 CD관 슬리브" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>알폼 매립박스 · CD관 · 슬리브</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>알폼 매립박스 · CD관 · 슬리브</span></span><span class="photo-site">2025.10 · 옥상 옹벽 매립박스 · 외단열 선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_101.jpg" data-cap="철근 벽체 매립박스 몰탈 유입 차단 테이핑" data-title="철근 벽체 매립박스 테이핑" data-stage="골조·선배관" data-date="2025.10" data-site="옥상 옹벽 매립박스 · 외단열 선배관" aria-label="철근 벽체 매립박스 몰탈 유입 차단 테이핑 — 크게 보기">
             <img src="work_101.jpg" alt="철근 벽체 매립박스 차단 테이핑" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>철근 벽체 매립박스 테이핑</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>철근 벽체 매립박스 테이핑</span></span><span class="photo-site">2025.10 · 옥상 옹벽 매립박스 · 외단열 선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_99.jpg" data-cap="외단열 외벽 전 세대 다발 주름관 선배관" data-title="외단열 외벽 다발 주름관" data-stage="외벽·목조주택" data-date="2025.10" data-site="옥상 옹벽 매립박스 · 외단열 선배관" aria-label="외단열 외벽 전 세대 다발 주름관 선배관 — 크게 보기">
             <img src="work_99.jpg" alt="외단열 외벽 다발 주름관 선배관" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>외단열 외벽 다발 주름관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>외단열 외벽 다발 주름관</span></span><span class="photo-site">2025.10 · 옥상 옹벽 매립박스 · 외단열 선배관</span></span>
           </button>
         </div>
       </article>
@@ -882,25 +891,25 @@
             <img src="work_102.jpg" alt="물류창고 철골 천정 노출배관" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>물류창고 철골 천정 노출배관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>물류창고 철골 천정 노출배관</span></span><span class="photo-site">2025.09 · 대형 물류센터 · 사무실</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_105.jpg" data-cap="대형 사무실 텍스 천정 다대 배관·보양 시공" data-title="대형 사무실 텍스 천정 다대 배관" data-stage="천정·노출배관·점검" data-date="2025.09" data-site="대형 물류센터 · 사무실" aria-label="대형 사무실 텍스 천정 다대 배관·보양 시공 — 크게 보기">
             <img src="work_105.jpg" alt="대형 사무실 텍스 천정 다대 배관" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>대형 사무실 텍스 천정 다대 배관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>대형 사무실 텍스 천정 다대 배관</span></span><span class="photo-site">2025.09 · 대형 물류센터 · 사무실</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_103.jpg" data-cap="대형 물류센터 스탠드형 냉난방기 2대 완공" data-title="물류센터 스탠드 냉난방기 완공" data-stage="실내기·실외기 완공" data-date="2025.09" data-site="대형 물류센터 · 사무실" aria-label="대형 물류센터 스탠드형 냉난방기 2대 완공 — 크게 보기">
             <img src="work_103.jpg" alt="물류센터 스탠드 냉난방기 2대" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>물류센터 스탠드 냉난방기 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>물류센터 스탠드 냉난방기 완공</span></span><span class="photo-site">2025.09 · 대형 물류센터 · 사무실</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_104.jpg" data-cap="물류센터 철골 가대 대형 멀티 실외기 설치" data-title="물류센터 철골 가대 실외기" data-stage="실내기·실외기 완공" data-date="2025.09" data-site="대형 물류센터 · 사무실" aria-label="물류센터 철골 가대 대형 멀티 실외기 설치 — 크게 보기">
             <img src="work_104.jpg" alt="물류센터 철골 가대 멀티 실외기" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>물류센터 철골 가대 실외기</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>물류센터 철골 가대 실외기</span></span><span class="photo-site">2025.09 · 대형 물류센터 · 사무실</span></span>
           </button>
         </div>
       </article>
@@ -916,55 +925,55 @@
             <img src="work_111.jpg" alt="리조트·호텔 현장 배관·점검구 자재 반입" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>리조트·호텔 자재 반입</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>리조트·호텔 자재 반입</span></span><span class="photo-site">2025.04 · 연회장 · 대강당 · 리조트 호텔 객실</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_106.jpg" data-cap="대강당·연회장 바닥·벽면 보양 및 천정 시공" data-title="대강당·연회장 보양 · 천정 시공" data-stage="천정·노출배관·점검" data-date="2025.04" data-site="연회장 · 대강당 · 리조트 호텔 객실" aria-label="대강당·연회장 바닥·벽면 보양 및 천정 시공 — 크게 보기">
             <img src="work_106.jpg" alt="대강당·연회장 보양 및 천정 시공" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>대강당·연회장 보양 · 천정 시공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>대강당·연회장 보양 · 천정 시공</span></span><span class="photo-site">2025.04 · 연회장 · 대강당 · 리조트 호텔 객실</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_112.jpg" data-cap="호텔 객실 복도 전 구간 바닥 보양" data-title="호텔 객실 복도 바닥 보양" data-stage="천정·노출배관·점검" data-date="2025.04" data-site="연회장 · 대강당 · 리조트 호텔 객실" aria-label="호텔 객실 복도 전 구간 바닥 보양 — 크게 보기">
             <img src="work_112.jpg" alt="호텔 객실 복도 바닥 보양" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>호텔 객실 복도 바닥 보양</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>호텔 객실 복도 바닥 보양</span></span><span class="photo-site">2025.04 · 연회장 · 대강당 · 리조트 호텔 객실</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_113.jpg" data-cap="리조트 객실 천정 1WAY 타공 및 점검구 시공" data-title="리조트 객실 1WAY 타공 · 점검구" data-stage="천정·노출배관·점검" data-date="2025.04" data-site="연회장 · 대강당 · 리조트 호텔 객실" aria-label="리조트 객실 천정 1WAY 타공 및 점검구 시공 — 크게 보기">
             <img src="work_113.jpg" alt="리조트 객실 천정 1WAY 타공·점검구" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>리조트 객실 1WAY 타공 · 점검구</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>리조트 객실 1WAY 타공 · 점검구</span></span><span class="photo-site">2025.04 · 연회장 · 대강당 · 리조트 호텔 객실</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_78.jpg" data-cap="호텔·상업 로비 철저한 보양 후 4WAY 시스템에어컨 시공" data-title="호텔·로비 보양 · 4WAY 시공" data-stage="실내기·실외기 완공" data-date="2025.04" data-site="연회장 · 대강당 · 리조트 호텔 객실" aria-label="호텔·상업 로비 철저한 보양 후 4WAY 시스템에어컨 시공 — 크게 보기">
             <img src="work_78.jpg" alt="로비 보양 4WAY 시스템에어컨" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>호텔·로비 보양 · 4WAY 시공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>호텔·로비 보양 · 4WAY 시공</span></span><span class="photo-site">2025.04 · 연회장 · 대강당 · 리조트 호텔 객실</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_107.jpg" data-cap="대강당·연회장 LG 4WAY 시스템에어컨 완공" data-title="대강당·연회장 LG 4WAY 완공" data-stage="실내기·실외기 완공" data-date="2025.04" data-site="연회장 · 대강당 · 리조트 호텔 객실" aria-label="대강당·연회장 LG 4WAY 시스템에어컨 완공 — 크게 보기">
             <img src="work_107.jpg" alt="대강당·연회장 LG 4WAY 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>대강당·연회장 LG 4WAY 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>대강당·연회장 LG 4WAY 완공</span></span><span class="photo-site">2025.04 · 연회장 · 대강당 · 리조트 호텔 객실</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_108.jpg" data-cap="외부 LG MULTI V SUPER 5 실외기·배관 결선" data-title="외부 LG MULTI V SUPER 5 · 배관 결선" data-stage="실내기·실외기 완공" data-date="2025.04" data-site="연회장 · 대강당 · 리조트 호텔 객실" aria-label="외부 LG MULTI V SUPER 5 실외기·배관 결선 — 크게 보기">
             <img src="work_108.jpg" alt="LG MULTI V SUPER 5 실외기 배관 결선" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>외부 LG MULTI V SUPER 5 · 배관 결선</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>외부 LG MULTI V SUPER 5 · 배관 결선</span></span><span class="photo-site">2025.04 · 연회장 · 대강당 · 리조트 호텔 객실</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_109.jpg" data-cap="연회장 복도 LG 4WAY 다대 일렬 완공" data-title="연회장 복도 LG 4WAY 일렬" data-stage="실내기·실외기 완공" data-date="2025.04" data-site="연회장 · 대강당 · 리조트 호텔 객실" aria-label="연회장 복도 LG 4WAY 다대 일렬 완공 — 크게 보기">
             <img src="work_109.jpg" alt="연회장 복도 LG 4WAY 일렬 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>연회장 복도 LG 4WAY 일렬</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>연회장 복도 LG 4WAY 일렬</span></span><span class="photo-site">2025.04 · 연회장 · 대강당 · 리조트 호텔 객실</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_110.jpg" data-cap="연회장 로비 4WAY 천정형 완공" data-title="연회장 로비 4WAY 완공" data-stage="실내기·실외기 완공" data-date="2025.04" data-site="연회장 · 대강당 · 리조트 호텔 객실" aria-label="연회장 로비 4WAY 천정형 완공 — 크게 보기">
             <img src="work_110.jpg" alt="연회장 로비 4WAY 천정형 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>연회장 로비 4WAY 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>연회장 로비 4WAY 완공</span></span><span class="photo-site">2025.04 · 연회장 · 대강당 · 리조트 호텔 객실</span></span>
           </button>
         </div>
       </article>
@@ -980,31 +989,31 @@
             <img src="work_114.jpg" alt="사무실 텍스 천정 4WAY 설치 시공" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>사무실 텍스 천정 4WAY 설치</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>사무실 텍스 천정 4WAY 설치</span></span><span class="photo-site">2025.03 · 사무실 텍스 천정 4WAY·1WAY</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_115.jpg" data-cap="사무실 텍스 천정 1WAY 시스템에어컨 설치 완공" data-title="사무실 텍스 천정 1WAY 완공" data-stage="실내기·실외기 완공" data-date="2025.03" data-site="사무실 텍스 천정 4WAY·1WAY" aria-label="사무실 텍스 천정 1WAY 시스템에어컨 설치 완공 — 크게 보기">
             <img src="work_115.jpg" alt="사무실 텍스 천정 1WAY 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>사무실 텍스 천정 1WAY 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>사무실 텍스 천정 1WAY 완공</span></span><span class="photo-site">2025.03 · 사무실 텍스 천정 4WAY·1WAY</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_116.jpg" data-cap="사무실 옥상 2팬 멀티 실외기 설치 완공" data-title="사무실 옥상 2팬 멀티 실외기" data-stage="실내기·실외기 완공" data-date="2025.03" data-site="사무실 텍스 천정 4WAY·1WAY" aria-label="사무실 옥상 2팬 멀티 실외기 설치 완공 — 크게 보기">
             <img src="work_116.jpg" alt="사무실 옥상 2팬 멀티 실외기" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>사무실 옥상 2팬 멀티 실외기</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>사무실 옥상 2팬 멀티 실외기</span></span><span class="photo-site">2025.03 · 사무실 텍스 천정 4WAY·1WAY</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_117.jpg" data-cap="사무실 텍스 천정 4WAY 시스템에어컨 완공" data-title="사무실 텍스 천정 4WAY 완공" data-stage="실내기·실외기 완공" data-date="2025.03" data-site="사무실 텍스 천정 4WAY·1WAY" aria-label="사무실 텍스 천정 4WAY 시스템에어컨 완공 — 크게 보기">
             <img src="work_117.jpg" alt="사무실 텍스 천정 4WAY 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>사무실 텍스 천정 4WAY 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>사무실 텍스 천정 4WAY 완공</span></span><span class="photo-site">2025.03 · 사무실 텍스 천정 4WAY·1WAY</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_118.jpg" data-cap="사무실 텍스 천정 LG 1WAY 시스템에어컨 완공" data-title="사무실 텍스 천정 LG 1WAY 완공" data-stage="실내기·실외기 완공" data-date="2025.03" data-site="사무실 텍스 천정 4WAY·1WAY" aria-label="사무실 텍스 천정 LG 1WAY 시스템에어컨 완공 — 크게 보기">
             <img src="work_118.jpg" alt="사무실 텍스 천정 LG 1WAY 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>사무실 텍스 천정 LG 1WAY 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>사무실 텍스 천정 LG 1WAY 완공</span></span><span class="photo-site">2025.03 · 사무실 텍스 천정 4WAY·1WAY</span></span>
           </button>
         </div>
       </article>
@@ -1020,19 +1029,19 @@
             <img src="work_119.jpg" alt="옥상 전 세대 LG 실외기 8대" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 LG 실외기 8대 일렬 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 LG 실외기 8대 일렬 완공</span></span><span class="photo-site">2024.12 · 옥상 LG 실외기 대단지</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_120.jpg" data-cap="옥상 매립박스 배관 직결·실외기 빗물받이 마감" data-title="옥상 배관 직결 · 빗물받이" data-stage="실내기·실외기 완공" data-date="2024.12" data-site="옥상 LG 실외기 대단지" aria-label="옥상 매립박스 배관 직결·실외기 빗물받이 마감 — 크게 보기">
             <img src="work_120.jpg" alt="옥상 매립박스 배관·빗물받이" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 배관 직결 · 빗물받이</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 배관 직결 · 빗물받이</span></span><span class="photo-site">2024.12 · 옥상 LG 실외기 대단지</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_121.jpg" data-cap="옥상 대단지 세대 LG 실외기 양열 일렬 완공" data-title="옥상 대단지 LG 실외기 양열" data-stage="실내기·실외기 완공" data-date="2024.12" data-site="옥상 LG 실외기 대단지" aria-label="옥상 대단지 세대 LG 실외기 양열 일렬 완공 — 크게 보기">
             <img src="work_121.jpg" alt="옥상 대단지 LG 실외기 양열 일렬" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 대단지 LG 실외기 양열</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 대단지 LG 실외기 양열</span></span><span class="photo-site">2024.12 · 옥상 LG 실외기 대단지</span></span>
           </button>
         </div>
       </article>
@@ -1048,37 +1057,37 @@
             <img src="work_122.jpg" alt="신축 주거 LG 벽걸이 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>신축 주거 LG 벽걸이 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>신축 주거 LG 벽걸이 완공</span></span><span class="photo-site">2024.11 · 신축 주거 · 단독주택</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_125.jpg" data-cap="옥상 LG 휘센 정품 실외기 대량 반입" data-title="옥상 LG 휘센 자재 반입" data-stage="골조·선배관" data-date="2024.11" data-site="신축 주거 · 단독주택" aria-label="옥상 LG 휘센 정품 실외기 대량 반입 — 크게 보기">
             <img src="work_125.jpg" alt="옥상 LG 휘센 실외기 대량 반입" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 LG 휘센 자재 반입</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 LG 휘센 자재 반입</span></span><span class="photo-site">2024.11 · 신축 주거 · 단독주택</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_123.jpg" data-cap="고급 단독주택 주방·거실 LG 1WAY 완공" data-title="단독주택 주방·거실 1WAY" data-stage="실내기·실외기 완공" data-date="2024.11" data-site="신축 주거 · 단독주택" aria-label="고급 단독주택 주방·거실 LG 1WAY 완공 — 크게 보기">
             <img src="work_123.jpg" alt="고급 단독주택 주방·거실 1WAY" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>단독주택 주방·거실 1WAY</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>단독주택 주방·거실 1WAY</span></span><span class="photo-site">2024.11 · 신축 주거 · 단독주택</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_124.jpg" data-cap="고급 단독주택 통창 거실 LG 1WAY 2대 완공" data-title="통창 거실 1WAY 2대 완공" data-stage="실내기·실외기 완공" data-date="2024.11" data-site="신축 주거 · 단독주택" aria-label="고급 단독주택 통창 거실 LG 1WAY 2대 완공 — 크게 보기">
             <img src="work_124.jpg" alt="고급 단독주택 통창 거실 1WAY 2대" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>통창 거실 1WAY 2대 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>통창 거실 1WAY 2대 완공</span></span><span class="photo-site">2024.11 · 신축 주거 · 단독주택</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_126.jpg" data-cap="신축 다가구·다세대 골조 현장" data-title="신축 다가구 골조 현장" data-stage="골조·선배관" data-date="2024.11" data-site="신축 주거 · 단독주택" aria-label="신축 다가구·다세대 골조 현장 — 크게 보기">
             <img src="work_126.jpg" alt="신축 다가구·다세대 골조 현장" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>신축 다가구 골조 현장</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>신축 다가구 골조 현장</span></span><span class="photo-site">2024.11 · 신축 주거 · 단독주택</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_127.jpg" data-cap="단독주택 시스템에어컨 시공 현장 외관" data-title="단독주택 시공 현장 외관" data-stage="실내기·실외기 완공" data-date="2024.11" data-site="신축 주거 · 단독주택" aria-label="단독주택 시스템에어컨 시공 현장 외관 — 크게 보기">
             <img src="work_127.jpg" alt="단독주택 시스템에어컨 시공 외관" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>단독주택 시공 현장 외관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>단독주택 시공 현장 외관</span></span><span class="photo-site">2024.11 · 신축 주거 · 단독주택</span></span>
           </button>
         </div>
       </article>
@@ -1094,19 +1103,19 @@
             <img src="work_128.jpg" alt="공동주택 슬래브 A/C 매립배관 입상" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>슬래브 A/C 매립배관 입상</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>슬래브 A/C 매립배관 입상</span></span><span class="photo-site">2024.01 · 공동주택 슬래브 선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_129.jpg" data-cap="대형 아파트 단지 슬래브 전 세대 선배관" data-title="아파트 단지 슬래브 전 세대 선배관" data-stage="골조·선배관" data-date="2024.01" data-site="공동주택 슬래브 선배관" aria-label="대형 아파트 단지 슬래브 전 세대 선배관 — 크게 보기">
             <img src="work_129.jpg" alt="대형 아파트 단지 슬래브 전 세대 선배관" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>아파트 단지 슬래브 전 세대 선배관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>아파트 단지 슬래브 전 세대 선배관</span></span><span class="photo-site">2024.01 · 공동주택 슬래브 선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_130.jpg" data-cap="동절기 보양 천막 아래 슬래브 배관망 시공" data-title="동절기 보양 · 슬래브 배관망" data-stage="골조·선배관" data-date="2024.01" data-site="공동주택 슬래브 선배관" aria-label="동절기 보양 천막 아래 슬래브 배관망 시공 — 크게 보기">
             <img src="work_130.jpg" alt="동절기 보양 천막 아래 슬래브 배관망" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>동절기 보양 · 슬래브 배관망</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>동절기 보양 · 슬래브 배관망</span></span><span class="photo-site">2024.01 · 공동주택 슬래브 선배관</span></span>
           </button>
         </div>
       </article>
@@ -1122,19 +1131,19 @@
             <img src="work_131.jpg" alt="매립박스 질소 가압 게이지 기밀 테스트" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>매립박스 질소 가압 게이지 점검</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>매립박스 질소 가압 게이지 점검</span></span><span class="photo-site">2023.10 · 신축 다세대 매립박스 질소 기밀 점검</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_132.jpg" data-cap="신축 고층 다세대 타워크레인 현장 외관" data-title="신축 고층 다세대 · 타워크레인 외관" data-stage="골조·선배관" data-date="2023.10" data-site="신축 다세대 매립박스 질소 기밀 점검" aria-label="신축 고층 다세대 타워크레인 현장 외관 — 크게 보기">
             <img src="work_132.jpg" alt="신축 고층 다세대 타워크레인 현장 외관" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>신축 고층 다세대 · 타워크레인 외관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>신축 고층 다세대 · 타워크레인 외관</span></span><span class="photo-site">2023.10 · 신축 다세대 매립박스 질소 기밀 점검</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_133.jpg" data-cap="석고보드 마감 세대 질소 기밀 점검 현장" data-title="석고보드 마감 세대 · 질소 기밀 점검" data-stage="천정·노출배관·점검" data-date="2023.10" data-site="신축 다세대 매립박스 질소 기밀 점검" aria-label="석고보드 마감 세대 질소 기밀 점검 현장 — 크게 보기">
             <img src="work_133.jpg" alt="석고보드 마감 세대 질소 기밀 점검 현장" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>석고보드 마감 세대 · 질소 기밀 점검</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>석고보드 마감 세대 · 질소 기밀 점검</span></span><span class="photo-site">2023.10 · 신축 다세대 매립박스 질소 기밀 점검</span></span>
           </button>
         </div>
       </article>
@@ -1150,25 +1159,25 @@
             <img src="work_134.jpg" alt="숙박업소 옥상 LG DUAL Inverter 실외기 일렬" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 LG DUAL Inverter 실외기 일렬</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 LG DUAL Inverter 실외기 일렬</span></span><span class="photo-site">2023.03 · 숙박업소 전 객실 벽걸이·실외기 일괄 시공</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_135.jpg" data-cap="숙박업소 옥상 LG 실외기 일괄 진공·동관 작업" data-title="옥상 LG 실외기 진공 · 동관 작업" data-stage="천정·노출배관·점검" data-date="2023.03" data-site="숙박업소 전 객실 벽걸이·실외기 일괄 시공" aria-label="숙박업소 옥상 LG 실외기 일괄 진공·동관 작업 — 크게 보기">
             <img src="work_135.jpg" alt="숙박업소 옥상 LG 실외기 진공·동관 작업" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 LG 실외기 진공 · 동관 작업</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 LG 실외기 진공 · 동관 작업</span></span><span class="photo-site">2023.03 · 숙박업소 전 객실 벽걸이·실외기 일괄 시공</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_136.jpg" data-cap="숙박업소 객실 LG 벽걸이 에어컨 설치·시운전 완공" data-title="객실 LG 벽걸이 설치 · 시운전" data-stage="실내기·실외기 완공" data-date="2023.03" data-site="숙박업소 전 객실 벽걸이·실외기 일괄 시공" aria-label="숙박업소 객실 LG 벽걸이 에어컨 설치·시운전 완공 — 크게 보기">
             <img src="work_136.jpg" alt="숙박업소 객실 LG 벽걸이 설치·시운전" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>객실 LG 벽걸이 설치 · 시운전</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>객실 LG 벽걸이 설치 · 시운전</span></span><span class="photo-site">2023.03 · 숙박업소 전 객실 벽걸이·실외기 일괄 시공</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_137.jpg" data-cap="숙박업소 리모델링 건물 외벽 배관·현장 외관" data-title="숙박업소 외벽 배관 · 건물 외관" data-stage="외벽·목조주택" data-date="2023.03" data-site="숙박업소 전 객실 벽걸이·실외기 일괄 시공" aria-label="숙박업소 리모델링 건물 외벽 배관·현장 외관 — 크게 보기">
             <img src="work_137.jpg" alt="숙박업소 리모델링 건물 외벽 배관·외관" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>숙박업소 외벽 배관 · 건물 외관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>숙박업소 외벽 배관 · 건물 외관</span></span><span class="photo-site">2023.03 · 숙박업소 전 객실 벽걸이·실외기 일괄 시공</span></span>
           </button>
         </div>
       </article>
@@ -1184,19 +1193,19 @@
             <img src="work_138.jpg" alt="목조주택 신축 현장 외관" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>목조주택 신축 현장 외관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>목조주택 신축 현장 외관</span></span><span class="photo-site">2023.03 · 목조주택 신축 골조 선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_139.jpg" data-cap="목조주택 스터드·장선 사이 보온 드레인 선배관" data-title="목조 스터드 · 드레인 선배관" data-stage="외벽·목조주택" data-date="2023.03" data-site="목조주택 신축 골조 선배관" aria-label="목조주택 스터드·장선 사이 보온 드레인 선배관 — 크게 보기">
             <img src="work_139.jpg" alt="목조주택 스터드·장선 드레인 선배관" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>목조 스터드 · 드레인 선배관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>목조 스터드 · 드레인 선배관</span></span><span class="photo-site">2023.03 · 목조주택 신축 골조 선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_140.jpg" data-cap="목조주택 다락 경사 벽면 스터드 선배관·드레인 엘보" data-title="다락 경사 벽면 · 스터드 선배관" data-stage="외벽·목조주택" data-date="2023.03" data-site="목조주택 신축 골조 선배관" aria-label="목조주택 다락 경사 벽면 스터드 선배관·드레인 엘보 — 크게 보기">
             <img src="work_140.jpg" alt="목조주택 다락 경사 벽면 선배관" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>다락 경사 벽면 · 스터드 선배관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>다락 경사 벽면 · 스터드 선배관</span></span><span class="photo-site">2023.03 · 목조주택 신축 골조 선배관</span></span>
           </button>
         </div>
       </article>
@@ -1212,43 +1221,43 @@
             <img src="work_146.jpg" alt="신축 다세대 건물 전경" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>신축 다세대 건물 전경</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>신축 다세대 건물 전경</span></span><span class="photo-site">2022.12 · 신축 다세대 매립배관·실외기 완공</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_147.jpg" data-cap="옥상 전 세대 매립박스 주름관 배관 인출" data-title="옥상 매립박스 · 주름관 인출" data-stage="골조·선배관" data-date="2022.12" data-site="신축 다세대 매립배관·실외기 완공" aria-label="옥상 전 세대 매립박스 주름관 배관 인출 — 크게 보기">
             <img src="work_147.jpg" alt="옥상 전 세대 매립박스 주름관 인출" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 매립박스 · 주름관 인출</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 매립박스 · 주름관 인출</span></span><span class="photo-site">2022.12 · 신축 다세대 매립배관·실외기 완공</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_141.jpg" data-cap="신축 다세대 매립박스 동관 배관·벽걸이 브라켓 시공" data-title="매립박스 동관 · 벽걸이 브라켓" data-stage="골조·선배관" data-date="2022.12" data-site="신축 다세대 매립배관·실외기 완공" aria-label="신축 다세대 매립박스 동관 배관·벽걸이 브라켓 시공 — 크게 보기">
             <img src="work_141.jpg" alt="매립박스 동관 배관·벽걸이 브라켓" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>매립박스 동관 · 벽걸이 브라켓</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>매립박스 동관 · 벽걸이 브라켓</span></span><span class="photo-site">2022.12 · 신축 다세대 매립배관·실외기 완공</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_142.jpg" data-cap="옥상 LG 실외기 일괄 진공 펌프·기밀 점검" data-title="옥상 LG 실외기 진공 · 기밀 점검" data-stage="천정·노출배관·점검" data-date="2022.12" data-site="신축 다세대 매립배관·실외기 완공" aria-label="옥상 LG 실외기 일괄 진공 펌프·기밀 점검 — 크게 보기">
             <img src="work_142.jpg" alt="옥상 LG 실외기 진공·기밀 점검" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 LG 실외기 진공 · 기밀 점검</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 LG 실외기 진공 · 기밀 점검</span></span><span class="photo-site">2022.12 · 신축 다세대 매립배관·실외기 완공</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_143.jpg" data-cap="LG 휘센 듀얼 인버터 벽걸이 에어컨 설치 완공" data-title="LG 휘센 벽걸이 완공" data-stage="실내기·실외기 완공" data-date="2022.12" data-site="신축 다세대 매립배관·실외기 완공" aria-label="LG 휘센 듀얼 인버터 벽걸이 에어컨 설치 완공 — 크게 보기">
             <img src="work_143.jpg" alt="LG 휘센 듀얼 인버터 벽걸이 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>LG 휘센 벽걸이 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>LG 휘센 벽걸이 완공</span></span><span class="photo-site">2022.12 · 신축 다세대 매립배관·실외기 완공</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_144.jpg" data-cap="옥상 LG 실외기 5대 일렬·빗물받이 마감 완공" data-title="옥상 LG 실외기 5대 · 빗물받이" data-stage="실내기·실외기 완공" data-date="2022.12" data-site="신축 다세대 매립배관·실외기 완공" aria-label="옥상 LG 실외기 5대 일렬·빗물받이 마감 완공 — 크게 보기">
             <img src="work_144.jpg" alt="옥상 LG 실외기 5대 일렬·빗물받이" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 LG 실외기 5대 · 빗물받이</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 LG 실외기 5대 · 빗물받이</span></span><span class="photo-site">2022.12 · 신축 다세대 매립배관·실외기 완공</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_145.jpg" data-cap="건물 외벽 다세대 LG 실외기 일렬·방진 받침 완공" data-title="외벽 LG 실외기 일렬 · 방진 받침" data-stage="실내기·실외기 완공" data-date="2022.12" data-site="신축 다세대 매립배관·실외기 완공" aria-label="건물 외벽 다세대 LG 실외기 일렬·방진 받침 완공 — 크게 보기">
             <img src="work_145.jpg" alt="건물 외벽 다세대 LG 실외기 일렬·방진 받침" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>외벽 LG 실외기 일렬 · 방진 받침</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>외벽 LG 실외기 일렬 · 방진 받침</span></span><span class="photo-site">2022.12 · 신축 다세대 매립배관·실외기 완공</span></span>
           </button>
         </div>
       </article>
@@ -1264,19 +1273,19 @@
             <img src="work_148.jpg" alt="옥상 중앙 배관 트레이 양열 실외기 10대 대칭 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 중앙 덕트 · 실외기 10대</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 중앙 덕트 · 실외기 10대</span></span><span class="photo-site">2022.08 · 신축 다세대 중앙덕트 실외기·벽걸이 완공</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_149.jpg" data-cap="신축 다세대 옥상 콘크리트 패드 실외기 일렬 완공" data-title="옥상 콘크리트 패드 · 실외기 일렬" data-stage="실내기·실외기 완공" data-date="2022.08" data-site="신축 다세대 중앙덕트 실외기·벽걸이 완공" aria-label="신축 다세대 옥상 콘크리트 패드 실외기 일렬 완공 — 크게 보기">
             <img src="work_149.jpg" alt="신축 다세대 옥상 콘크리트 패드 실외기 일렬" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 콘크리트 패드 · 실외기 일렬</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 콘크리트 패드 · 실외기 일렬</span></span><span class="photo-site">2022.08 · 신축 다세대 중앙덕트 실외기·벽걸이 완공</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_150.jpg" data-cap="신축 세대 위니아 인버터 벽걸이 시운전 완공" data-title="신축 세대 · 벽걸이 시운전 완공" data-stage="실내기·실외기 완공" data-date="2022.08" data-site="신축 다세대 중앙덕트 실외기·벽걸이 완공" aria-label="신축 세대 위니아 인버터 벽걸이 시운전 완공 — 크게 보기">
             <img src="work_150.jpg" alt="신축 세대 위니아 인버터 벽걸이 시운전" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>신축 세대 · 벽걸이 시운전 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>신축 세대 · 벽걸이 시운전 완공</span></span><span class="photo-site">2022.08 · 신축 다세대 중앙덕트 실외기·벽걸이 완공</span></span>
           </button>
         </div>
       </article>
@@ -1292,19 +1301,19 @@
             <img src="work_151.jpg" alt="옥상 위니아 실외기 및 진공펌프·매니폴드 작업 준비" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 실외기 · 진공 준비</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 실외기 · 진공 준비</span></span><span class="photo-site">2022.07.25 · 신축 다세대 옥상 배관 트레이·벽걸이 일괄 시공</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_152.jpg" data-cap="옥상 중앙 배관 트레이·위니아 실외기 9대 일렬 완공" data-title="옥상 배관 트레이 · 실외기 9대" data-stage="실내기·실외기 완공" data-date="2022.07.25" data-site="신축 다세대 옥상 배관 트레이·벽걸이 일괄 시공" aria-label="옥상 중앙 배관 트레이·위니아 실외기 9대 일렬 완공 — 크게 보기">
             <img src="work_152.jpg" alt="옥상 중앙 배관 트레이·위니아 실외기 9대 일렬 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 배관 트레이 · 실외기 9대</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 배관 트레이 · 실외기 9대</span></span><span class="photo-site">2022.07.25 · 신축 다세대 옥상 배관 트레이·벽걸이 일괄 시공</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_153.jpg" data-cap="위니아 인버터 벽걸이 에어컨 시운전 완공" data-title="위니아 벽걸이 시운전" data-stage="실내기·실외기 완공" data-date="2022.07.25" data-site="신축 다세대 옥상 배관 트레이·벽걸이 일괄 시공" aria-label="위니아 인버터 벽걸이 에어컨 시운전 완공 — 크게 보기">
             <img src="work_153.jpg" alt="위니아 인버터 벽걸이 에어컨 시운전 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>위니아 벽걸이 시운전</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>위니아 벽걸이 시운전</span></span><span class="photo-site">2022.07.25 · 신축 다세대 옥상 배관 트레이·벽걸이 일괄 시공</span></span>
           </button>
         </div>
       </article>
@@ -1320,25 +1329,25 @@
             <img src="work_154.jpg" alt="신축 다세대·빌딩 골조 선배관 현장 외관" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>신축 빌딩 골조 현장 외관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>신축 빌딩 골조 현장 외관</span></span><span class="photo-site">2022.07.18 · 신축 빌딩 골조 천정·외벽 매립박스 선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_155.jpg" data-cap="골조 천정 전산볼트 행거 보온 배관 시공" data-title="골조 천정 행거 보온 배관" data-stage="천정·노출배관·점검" data-date="2022.07.18" data-site="신축 빌딩 골조 천정·외벽 매립박스 선배관" aria-label="골조 천정 전산볼트 행거 보온 배관 시공 — 크게 보기">
             <img src="work_155.jpg" alt="골조 천정 전산볼트 행거 보온 배관 시공" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>골조 천정 행거 보온 배관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>골조 천정 행거 보온 배관</span></span><span class="photo-site">2022.07.18 · 신축 빌딩 골조 천정·외벽 매립박스 선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_156.jpg" data-cap="외벽 세대별 매립박스 3개 일렬 수직 배관" data-title="외벽 매립박스 3개 일렬" data-stage="외벽·목조주택" data-date="2022.07.18" data-site="신축 빌딩 골조 천정·외벽 매립박스 선배관" aria-label="외벽 세대별 매립박스 3개 일렬 수직 배관 — 크게 보기">
             <img src="work_156.jpg" alt="외벽 세대별 매립박스 3개 일렬 수직 배관" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>외벽 매립박스 3개 일렬</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>외벽 매립박스 3개 일렬</span></span><span class="photo-site">2022.07.18 · 신축 빌딩 골조 천정·외벽 매립박스 선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_157.jpg" data-cap="외벽 수직 매립배관 및 매립박스 인입" data-title="외벽 수직 매립배관 인입" data-stage="외벽·목조주택" data-date="2022.07.18" data-site="신축 빌딩 골조 천정·외벽 매립박스 선배관" aria-label="외벽 수직 매립배관 및 매립박스 인입 — 크게 보기">
             <img src="work_157.jpg" alt="외벽 수직 매립배관 및 매립박스 인입" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>외벽 수직 매립배관 인입</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>외벽 수직 매립배관 인입</span></span><span class="photo-site">2022.07.18 · 신축 빌딩 골조 천정·외벽 매립박스 선배관</span></span>
           </button>
         </div>
       </article>
@@ -1354,19 +1363,19 @@
             <img src="work_158.jpg" alt="옥상 배관 트레이·냉매 보충 및 현장 작업" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 배관 트레이 · 냉매 작업</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 배관 트레이 · 냉매 작업</span></span><span class="photo-site">2022.07.15 · 신축 다세대 옥상 배관 트레이·실외기 9대 완공</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_159.jpg" data-cap="옥상 중앙 배관 트레이·위니아 실외기 9대 일렬 완공" data-title="옥상 배관 트레이 · 실외기 9대" data-stage="실내기·실외기 완공" data-date="2022.07.15" data-site="신축 다세대 옥상 배관 트레이·실외기 9대 완공" aria-label="옥상 중앙 배관 트레이·위니아 실외기 9대 일렬 완공 — 크게 보기">
             <img src="work_159.jpg" alt="옥상 중앙 배관 트레이·위니아 실외기 9대 일렬 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 배관 트레이 · 실외기 9대</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 배관 트레이 · 실외기 9대</span></span><span class="photo-site">2022.07.15 · 신축 다세대 옥상 배관 트레이·실외기 9대 완공</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_160.jpg" data-cap="신축 다세대 옥상 실외기 양열 및 배관 트레이 마감" data-title="옥상 실외기 양열 마감" data-stage="실내기·실외기 완공" data-date="2022.07.15" data-site="신축 다세대 옥상 배관 트레이·실외기 9대 완공" aria-label="신축 다세대 옥상 실외기 양열 및 배관 트레이 마감 — 크게 보기">
             <img src="work_160.jpg" alt="신축 다세대 옥상 실외기 양열 및 배관 트레이 마감" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 실외기 양열 마감</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 실외기 양열 마감</span></span><span class="photo-site">2022.07.15 · 신축 다세대 옥상 배관 트레이·실외기 9대 완공</span></span>
           </button>
         </div>
       </article>
@@ -1382,31 +1391,31 @@
             <img src="work_161.jpg" alt="세대 삼성 벽걸이 에어컨 설치 마감" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>삼성 벽걸이 설치</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>삼성 벽걸이 설치</span></span><span class="photo-site">2022.06.21 · 신축 다세대 삼성 실외기·벽걸이 일괄 시공</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_162.jpg" data-cap="테라스 삼성 실외기 자재 반입·매립배관 연결" data-title="삼성 실외기 자재 반입" data-stage="외벽·목조주택" data-date="2022.06.21" data-site="신축 다세대 삼성 실외기·벽걸이 일괄 시공" aria-label="테라스 삼성 실외기 자재 반입·매립배관 연결 — 크게 보기">
             <img src="work_162.jpg" alt="테라스 삼성 실외기 자재 반입·매립배관 연결" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>삼성 실외기 자재 반입</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>삼성 실외기 자재 반입</span></span><span class="photo-site">2022.06.21 · 신축 다세대 삼성 실외기·벽걸이 일괄 시공</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_163.jpg" data-cap="외벽 매립박스 커버·보온 배관 마감" data-title="외벽 매립박스 · 보온 배관" data-stage="외벽·목조주택" data-date="2022.06.21" data-site="신축 다세대 삼성 실외기·벽걸이 일괄 시공" aria-label="외벽 매립박스 커버·보온 배관 마감 — 크게 보기">
             <img src="work_163.jpg" alt="외벽 매립박스 커버·보온 배관 마감" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>외벽 매립박스 · 보온 배관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>외벽 매립박스 · 보온 배관</span></span><span class="photo-site">2022.06.21 · 신축 다세대 삼성 실외기·벽걸이 일괄 시공</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_164.jpg" data-cap="옥상 삼성 실외기 일렬·매립박스 연결 마감" data-title="옥상 삼성 실외기 일렬" data-stage="실내기·실외기 완공" data-date="2022.06.21" data-site="신축 다세대 삼성 실외기·벽걸이 일괄 시공" aria-label="옥상 삼성 실외기 일렬·매립박스 연결 마감 — 크게 보기">
             <img src="work_164.jpg" alt="옥상 삼성 실외기 일렬·매립박스 연결 마감" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 삼성 실외기 일렬</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 삼성 실외기 일렬</span></span><span class="photo-site">2022.06.21 · 신축 다세대 삼성 실외기·벽걸이 일괄 시공</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_165.jpg" data-cap="신축 세대 삼성 벽걸이 에어컨 설치 완공" data-title="삼성 벽걸이 완공" data-stage="실내기·실외기 완공" data-date="2022.06.21" data-site="신축 다세대 삼성 실외기·벽걸이 일괄 시공" aria-label="신축 세대 삼성 벽걸이 에어컨 설치 완공 — 크게 보기">
             <img src="work_165.jpg" alt="신축 세대 삼성 벽걸이 에어컨 설치 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>삼성 벽걸이 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>삼성 벽걸이 완공</span></span><span class="photo-site">2022.06.21 · 신축 다세대 삼성 실외기·벽걸이 일괄 시공</span></span>
           </button>
         </div>
       </article>
@@ -1422,19 +1431,19 @@
             <img src="work_166.jpg" alt="노출 천정 LG 4WAY 시스템에어컨·노출배관 2대 시공" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>노출 천정 LG 4WAY · 2대</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>노출 천정 LG 4WAY · 2대</span></span><span class="photo-site">2022.03.10 · 신축 상가주택 4WAY 노출배관·실외기 시공</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_167.jpg" data-cap="뿜칠 노출 천정 보온 배관·4WAY 근접 마감" data-title="뿜칠 천정 4WAY · 보온 배관" data-stage="천정·노출배관·점검" data-date="2022.03.10" data-site="신축 상가주택 4WAY 노출배관·실외기 시공" aria-label="뿜칠 노출 천정 보온 배관·4WAY 근접 마감 — 크게 보기">
             <img src="work_167.jpg" alt="뿜칠 노출 천정 보온 배관·4WAY 근접 마감" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>뿜칠 천정 4WAY · 보온 배관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>뿜칠 천정 4WAY · 보온 배관</span></span><span class="photo-site">2022.03.10 · 신축 상가주택 4WAY 노출배관·실외기 시공</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_168.jpg" data-cap="외부 LG Smart Inverter 2팬 실외기 2대 설치" data-title="LG 2팬 실외기 2대" data-stage="실내기·실외기 완공" data-date="2022.03.10" data-site="신축 상가주택 4WAY 노출배관·실외기 시공" aria-label="외부 LG Smart Inverter 2팬 실외기 2대 설치 — 크게 보기">
             <img src="work_168.jpg" alt="외부 LG Smart Inverter 2팬 실외기 2대 설치" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>LG 2팬 실외기 2대</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>LG 2팬 실외기 2대</span></span><span class="photo-site">2022.03.10 · 신축 상가주택 4WAY 노출배관·실외기 시공</span></span>
           </button>
         </div>
       </article>
@@ -1450,25 +1459,25 @@
             <img src="work_169.jpg" alt="우드 천정 LG 4WAY 시스템에어컨·노출 덕트 인테리어 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>우드 천정 4WAY · 노출 덕트</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>우드 천정 4WAY · 노출 덕트</span></span><span class="photo-site">2022.01.25 · 인테리어 상업공간 4WAY·벽걸이·시운전 점검</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_170.jpg" data-cap="상업공간 우드 천정 LG 4WAY 정밀 마감" data-title="우드 천정 4WAY 마감" data-stage="천정·노출배관·점검" data-date="2022.01.25" data-site="인테리어 상업공간 4WAY·벽걸이·시운전 점검" aria-label="상업공간 우드 천정 LG 4WAY 정밀 마감 — 크게 보기">
             <img src="work_170.jpg" alt="상업공간 우드 천정 LG 4WAY 정밀 마감" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>우드 천정 4WAY 마감</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>우드 천정 4WAY 마감</span></span><span class="photo-site">2022.01.25 · 인테리어 상업공간 4WAY·벽걸이·시운전 점검</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_171.jpg" data-cap="인테리어 우드 벽면 LG 휘센 벽걸이 에어컨 완공" data-title="우드 벽면 LG 벽걸이" data-stage="실내기·실외기 완공" data-date="2022.01.25" data-site="인테리어 상업공간 4WAY·벽걸이·시운전 점검" aria-label="인테리어 우드 벽면 LG 휘센 벽걸이 에어컨 완공 — 크게 보기">
             <img src="work_171.jpg" alt="인테리어 우드 벽면 LG 휘센 벽걸이 에어컨 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>우드 벽면 LG 벽걸이</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>우드 벽면 LG 벽걸이</span></span><span class="photo-site">2022.01.25 · 인테리어 상업공간 4WAY·벽걸이·시운전 점검</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_172.jpg" data-cap="LG 실외기 메인 PCB·결선 및 시운전 정밀 점검" data-title="실외기 PCB · 시운전 점검" data-stage="천정·노출배관·점검" data-date="2022.01.25" data-site="인테리어 상업공간 4WAY·벽걸이·시운전 점검" aria-label="LG 실외기 메인 PCB·결선 및 시운전 정밀 점검 — 크게 보기">
             <img src="work_172.jpg" alt="LG 실외기 메인 PCB·결선 및 시운전 정밀 점검" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>실외기 PCB · 시운전 점검</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>실외기 PCB · 시운전 점검</span></span><span class="photo-site">2022.01.25 · 인테리어 상업공간 4WAY·벽걸이·시운전 점검</span></span>
           </button>
         </div>
       </article>
@@ -1484,25 +1493,25 @@
             <img src="work_173.jpg" alt="신축 주택 거실·주방 LG 1WAY 천정형 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>거실·주방 LG 1WAY 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>거실·주방 LG 1WAY 완공</span></span><span class="photo-site">2022.01.20 · 신축 주택 1WAY 완공·실외기 정밀 결선</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_174.jpg" data-cap="신축 주택 침실 LG 휘센 1WAY 깔끔한 마감" data-title="침실 LG 휘센 1WAY" data-stage="실내기·실외기 완공" data-date="2022.01.20" data-site="신축 주택 1WAY 완공·실외기 정밀 결선" aria-label="신축 주택 침실 LG 휘센 1WAY 깔끔한 마감 — 크게 보기">
             <img src="work_174.jpg" alt="신축 주택 침실 LG 휘센 1WAY 깔끔한 마감" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>침실 LG 휘센 1WAY</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>침실 LG 휘센 1WAY</span></span><span class="photo-site">2022.01.20 · 신축 주택 1WAY 완공·실외기 정밀 결선</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_175.jpg" data-cap="동절기 옥상 LG 실외기 매니폴드 게이지 진공·기밀 점검" data-title="동절기 옥상 · 진공·기밀 점검" data-stage="천정·노출배관·점검" data-date="2022.01.20" data-site="신축 주택 1WAY 완공·실외기 정밀 결선" aria-label="동절기 옥상 LG 실외기 매니폴드 게이지 진공·기밀 점검 — 크게 보기">
             <img src="work_175.jpg" alt="동절기 옥상 LG 실외기 매니폴드 게이지 진공·기밀 점검" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>동절기 옥상 · 진공·기밀 점검</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>동절기 옥상 · 진공·기밀 점검</span></span><span class="photo-site">2022.01.20 · 신축 주택 1WAY 완공·실외기 정밀 결선</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_176.jpg" data-cap="멀티 실외기 5분기(A~E) 전원·통신 압착 단자 정밀 결선" data-title="실외기 전원·통신 결선" data-stage="천정·노출배관·점검" data-date="2022.01.20" data-site="신축 주택 1WAY 완공·실외기 정밀 결선" aria-label="멀티 실외기 5분기(A~E) 전원·통신 압착 단자 정밀 결선 — 크게 보기">
             <img src="work_176.jpg" alt="멀티 실외기 5분기(A~E) 전원·통신 압착 단자 정밀 결선" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>실외기 전원·통신 결선</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>실외기 전원·통신 결선</span></span><span class="photo-site">2022.01.20 · 신축 주택 1WAY 완공·실외기 정밀 결선</span></span>
           </button>
         </div>
       </article>
@@ -1518,19 +1527,19 @@
             <img src="work_177.jpg" alt="외벽 코너 다발 매립배관 수평 새들 고정" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>외벽 코너 다발 배관 · 새들 고정</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>외벽 코너 다발 배관 · 새들 고정</span></span><span class="photo-site">2021.10.18 · 신축 다세대 외벽 다발 선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_178.jpg" data-cap="외벽 수직 다발 냉매관·드레인관 일렬 상승 시공" data-title="외벽 수직 다발 배관 상승" data-stage="외벽·목조주택" data-date="2021.10.18" data-site="신축 다세대 외벽 다발 선배관" aria-label="외벽 수직 다발 냉매관·드레인관 일렬 상승 시공 — 크게 보기">
             <img src="work_178.jpg" alt="외벽 수직 다발 냉매관·드레인관 일렬 상승 시공" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>외벽 수직 다발 배관 상승</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>외벽 수직 다발 배관 상승</span></span><span class="photo-site">2021.10.18 · 신축 다세대 외벽 다발 선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_179.jpg" data-cap="외벽 세대별(202·302호) 배관 인출 및 매립 마감" data-title="세대별 배관 인출 · 매립 마감" data-stage="골조·선배관" data-date="2021.10.18" data-site="신축 다세대 외벽 다발 선배관" aria-label="외벽 세대별(202·302호) 배관 인출 및 매립 마감 — 크게 보기">
             <img src="work_179.jpg" alt="외벽 세대별(202·302호) 배관 인출 및 매립 마감" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>세대별 배관 인출 · 매립 마감</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>세대별 배관 인출 · 매립 마감</span></span><span class="photo-site">2021.10.18 · 신축 다세대 외벽 다발 선배관</span></span>
           </button>
         </div>
       </article>
@@ -1546,19 +1555,19 @@
             <img src="work_180.jpg" alt="옥상 외벽 스테인리스 빗물받이 후드 5개소 배관 인입 마감" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 스텐 후드 5개소 인입</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 스텐 후드 5개소 인입</span></span><span class="photo-site">2021.10.16 · 신축 다세대 옥상 실외기·스텐 후드 일괄 시공</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_181.jpg" data-cap="옥상 스텐 배관 후드·바닥 주름관 및 다열 실외기 완공" data-title="옥상 스텐 후드 · 다열 실외기" data-stage="실내기·실외기 완공" data-date="2021.10.16" data-site="신축 다세대 옥상 실외기·스텐 후드 일괄 시공" aria-label="옥상 스텐 배관 후드·바닥 주름관 및 다열 실외기 완공 — 크게 보기">
             <img src="work_181.jpg" alt="옥상 스텐 배관 후드·바닥 주름관 및 다열 실외기 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 스텐 후드 · 다열 실외기</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 스텐 후드 · 다열 실외기</span></span><span class="photo-site">2021.10.16 · 신축 다세대 옥상 실외기·스텐 후드 일괄 시공</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_182.jpg" data-cap="신축 다세대 옥상 LG 실외기 양열 일렬 완공" data-title="옥상 LG 실외기 양열 일렬" data-stage="실내기·실외기 완공" data-date="2021.10.16" data-site="신축 다세대 옥상 실외기·스텐 후드 일괄 시공" aria-label="신축 다세대 옥상 LG 실외기 양열 일렬 완공 — 크게 보기">
             <img src="work_182.jpg" alt="신축 다세대 옥상 LG 실외기 양열 일렬 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 LG 실외기 양열 일렬</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 LG 실외기 양열 일렬</span></span><span class="photo-site">2021.10.16 · 신축 다세대 옥상 실외기·스텐 후드 일괄 시공</span></span>
           </button>
         </div>
       </article>
@@ -1574,73 +1583,73 @@
             <img src="work_34.jpg" alt="세대 내 매립배관 박스" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>다세대 세대 내 매립박스</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>다세대 세대 내 매립박스</span></span><span class="photo-site">현장 기록 · 신축 다세대 · 옥상 LG 실외기 5대</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_37.jpg" data-cap="매립박스 동관 플레어 체결 및 벽걸이 브라켓 수평 고정" data-title="매립박스 · 브라켓 정밀 시공" data-stage="골조·선배관" data-date="현장 기록" data-site="신축 다세대 · 옥상 LG 실외기 5대" aria-label="매립박스 동관 플레어 체결 및 벽걸이 브라켓 수평 고정 — 크게 보기">
             <img src="work_37.jpg" alt="매립박스 벽걸이 브라켓" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>매립박스 · 브라켓 정밀 시공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>매립박스 · 브라켓 정밀 시공</span></span><span class="photo-site">현장 기록 · 신축 다세대 · 옥상 LG 실외기 5대</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_54.jpg" data-cap="옥상 실외기 패드 옹벽 매립박스 4개소 동관·통신선 인출" data-title="옥상 패드 매립박스 인출" data-stage="골조·선배관" data-date="현장 기록" data-site="신축 다세대 · 옥상 LG 실외기 5대" aria-label="옥상 실외기 패드 옹벽 매립박스 4개소 동관·통신선 인출 — 크게 보기">
             <img src="work_54.jpg" alt="옥상 패드 매립박스 배관 인출" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 패드 매립박스 인출</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 패드 매립박스 인출</span></span><span class="photo-site">현장 기록 · 신축 다세대 · 옥상 LG 실외기 5대</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_47.jpg" data-cap="옥상 실외기 매립배관 박스 5개소 전 세대 동시 질소 압력 기밀 테스트" data-title="전 세대 매립박스 질소 기밀 점검" data-stage="천정·노출배관·점검" data-date="현장 기록" data-site="신축 다세대 · 옥상 LG 실외기 5대" aria-label="옥상 실외기 매립배관 박스 5개소 전 세대 동시 질소 압력 기밀 테스트 — 크게 보기">
             <img src="work_47.jpg" alt="5개소 동시 질소 압력 점검" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>전 세대 매립박스 질소 기밀 점검</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>전 세대 매립박스 질소 기밀 점검</span></span><span class="photo-site">현장 기록 · 신축 다세대 · 옥상 LG 실외기 5대</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_21.jpg" data-cap="외벽 실외기 및 매립배관 인출 마감" data-title="외벽 실외기 · 매립 라인 마감" data-stage="외벽·목조주택" data-date="현장 기록" data-site="신축 다세대 · 옥상 LG 실외기 5대" aria-label="외벽 실외기 및 매립배관 인출 마감 — 크게 보기">
             <img src="work_21.jpg" alt="외벽 실외기 매립배관" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>외벽 실외기 · 매립 라인 마감</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>외벽 실외기 · 매립 라인 마감</span></span><span class="photo-site">현장 기록 · 신축 다세대 · 옥상 LG 실외기 5대</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_22.jpg" data-cap="외벽 매립배관 점검함 및 보호 커버 시공" data-title="외벽 매립배관 점검함 마감" data-stage="외벽·목조주택" data-date="현장 기록" data-site="신축 다세대 · 옥상 LG 실외기 5대" aria-label="외벽 매립배관 점검함 및 보호 커버 시공 — 크게 보기">
             <img src="work_22.jpg" alt="외벽 매립배관 점검함" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>외벽 매립배관 점검함 마감</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>외벽 매립배관 점검함 마감</span></span><span class="photo-site">현장 기록 · 신축 다세대 · 옥상 LG 실외기 5대</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_51.jpg" data-cap="매립박스 5개소 연계 옥상 LG 실외기 5대 일렬 설치 및 진공·냉매 작업" data-title="매립박스 연계 실외기 5대 완공" data-stage="실내기·실외기 완공" data-date="현장 기록" data-site="신축 다세대 · 옥상 LG 실외기 5대" aria-label="매립박스 5개소 연계 옥상 LG 실외기 5대 일렬 설치 및 진공·냉매 작업 — 크게 보기">
             <img src="work_51.jpg" alt="옥상 실외기 5대 일렬 진공 작업" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>매립박스 연계 실외기 5대 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>매립박스 연계 실외기 5대 완공</span></span><span class="photo-site">현장 기록 · 신축 다세대 · 옥상 LG 실외기 5대</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_35.jpg" data-cap="신축 다세대 옥상 실외기 일렬 정밀 설치 완공" data-title="옥상 다대 실외기 정렬 완공" data-stage="실내기·실외기 완공" data-date="현장 기록" data-site="신축 다세대 · 옥상 LG 실외기 5대" aria-label="신축 다세대 옥상 실외기 일렬 정밀 설치 완공 — 크게 보기">
             <img src="work_35.jpg" alt="옥상 실외기 일렬 설치" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 다대 실외기 정렬 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 다대 실외기 정렬 완공</span></span><span class="photo-site">현장 기록 · 신축 다세대 · 옥상 LG 실외기 5대</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_38.jpg" data-cap="신축 다세대 옥상 LG 실외기 다대 일렬 완공" data-title="옥상 LG 실외기 다대 완공" data-stage="실내기·실외기 완공" data-date="현장 기록" data-site="신축 다세대 · 옥상 LG 실외기 5대" aria-label="신축 다세대 옥상 LG 실외기 다대 일렬 완공 — 크게 보기">
             <img src="work_38.jpg" alt="옥상 LG 실외기 일렬 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>옥상 LG 실외기 다대 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>옥상 LG 실외기 다대 완공</span></span><span class="photo-site">현장 기록 · 신축 다세대 · 옥상 LG 실외기 5대</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_39.jpg" data-cap="실외기 배관 방수 후드 마감 및 냉매·진공 점검" data-title="방수 후드 · 실외기 마감" data-stage="실내기·실외기 완공" data-date="현장 기록" data-site="신축 다세대 · 옥상 LG 실외기 5대" aria-label="실외기 배관 방수 후드 마감 및 냉매·진공 점검 — 크게 보기">
             <img src="work_39.jpg" alt="배관 방수 후드 마감" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>방수 후드 · 실외기 마감</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>방수 후드 · 실외기 마감</span></span><span class="photo-site">현장 기록 · 신축 다세대 · 옥상 LG 실외기 5대</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_50.jpg" data-cap="도배·인테리어 마감 후 벽걸이 매립배관 박스 커버 정밀 마감" data-title="도배 마감 · 매립박스 커버" data-stage="실내기·실외기 완공" data-date="현장 기록" data-site="신축 다세대 · 옥상 LG 실외기 5대" aria-label="도배·인테리어 마감 후 벽걸이 매립배관 박스 커버 정밀 마감 — 크게 보기">
             <img src="work_50.jpg" alt="도배 마감 매립박스 커버" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>도배 마감 · 매립박스 커버</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>도배 마감 · 매립박스 커버</span></span><span class="photo-site">현장 기록 · 신축 다세대 · 옥상 LG 실외기 5대</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_36.jpg" data-cap="매립배관 연결 벽걸이 에어컨 깔끔 마감" data-title="매립배관 벽걸이 에어컨 완공" data-stage="실내기·실외기 완공" data-date="현장 기록" data-site="신축 다세대 · 옥상 LG 실외기 5대" aria-label="매립배관 연결 벽걸이 에어컨 깔끔 마감 — 크게 보기">
             <img src="work_36.jpg" alt="벽걸이 에어컨 마감" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>매립배관 벽걸이 에어컨 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>매립배관 벽걸이 에어컨 완공</span></span><span class="photo-site">현장 기록 · 신축 다세대 · 옥상 LG 실외기 5대</span></span>
           </button>
         </div>
       </article>
@@ -1656,19 +1665,19 @@
             <img src="work_73.jpg" alt="고층 오피스텔 신축 현장" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>고층 오피스텔 신축 선배관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>고층 오피스텔 신축 선배관</span></span><span class="photo-site">현장 기록 · 고층 오피스텔 · 주상복합</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_74.jpg" data-cap="고층 주상복합·오피스텔 전 세대 매립배관 준공 외관" data-title="고층 주상복합 준공 현장" data-stage="외벽·목조주택" data-date="현장 기록" data-site="고층 오피스텔 · 주상복합" aria-label="고층 주상복합·오피스텔 전 세대 매립배관 준공 외관 — 크게 보기">
             <img src="work_74.jpg" alt="고층 주상복합 준공 외관" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>고층 주상복합 준공 현장</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>고층 주상복합 준공 현장</span></span><span class="photo-site">현장 기록 · 고층 오피스텔 · 주상복합</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_75.jpg" data-cap="고층 오피스텔·아파트 실외기실 루버 및 4구 매립박스 마감" data-title="실외기실 4구 매립박스 마감" data-stage="실내기·실외기 완공" data-date="현장 기록" data-site="고층 오피스텔 · 주상복합" aria-label="고층 오피스텔·아파트 실외기실 루버 및 4구 매립박스 마감 — 크게 보기">
             <img src="work_75.jpg" alt="실외기실 4구 매립박스 마감" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>실외기실 4구 매립박스 마감</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>실외기실 4구 매립박스 마감</span></span><span class="photo-site">현장 기록 · 고층 오피스텔 · 주상복합</span></span>
           </button>
         </div>
       </article>
@@ -1684,61 +1693,61 @@
             <img src="work_49.jpg" alt="신축 기초 골조 현장" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>신축 기초 골조 · 선배관 착수</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>신축 기초 골조 · 선배관 착수</span></span><span class="photo-site">현장 기록 · 공공 · SH·LH 대형 단지</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_52.jpg" data-cap="대형 공공·신축 현장 슬래브 철근 배근 및 선배관 공정" data-title="대형 신축 현장 슬래브 배근" data-stage="골조·선배관" data-date="현장 기록" data-site="공공 · SH·LH 대형 단지" aria-label="대형 공공·신축 현장 슬래브 철근 배근 및 선배관 공정 — 크게 보기">
             <img src="work_52.jpg" alt="대형 신축 현장 슬래브 배근" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>대형 신축 현장 슬래브 배근</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>대형 신축 현장 슬래브 배근</span></span><span class="photo-site">현장 기록 · 공공 · SH·LH 대형 단지</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_59.jpg" data-cap="대형 공공신축 현장 골조·갱폼 공정 선배관 투입" data-title="대형 공공신축 골조 현장" data-stage="골조·선배관" data-date="현장 기록" data-site="공공 · SH·LH 대형 단지" aria-label="대형 공공신축 현장 골조·갱폼 공정 선배관 투입 — 크게 보기">
             <img src="work_59.jpg" alt="대형 공공신축 골조 현장" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>대형 공공신축 골조 현장</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>대형 공공신축 골조 현장</span></span><span class="photo-site">현장 기록 · 공공 · SH·LH 대형 단지</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_57.jpg" data-cap="슬래브 철근 배근 구간 계통별 CD관 매립선배관 포설" data-title="슬래브 계통별 CD관 포설" data-stage="골조·선배관" data-date="현장 기록" data-site="공공 · SH·LH 대형 단지" aria-label="슬래브 철근 배근 구간 계통별 CD관 매립선배관 포설 — 크게 보기">
             <img src="work_57.jpg" alt="슬래브 계통별 CD관 선배관" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>슬래브 계통별 CD관 포설</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>슬래브 계통별 CD관 포설</span></span><span class="photo-site">현장 기록 · 공공 · SH·LH 대형 단지</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_60.jpg" data-cap="슬래브 매립선배관 실별 구분 및 드레인 트랩 연결" data-title="슬래브 선배관 · 드레인 트랩" data-stage="골조·선배관" data-date="현장 기록" data-site="공공 · SH·LH 대형 단지" aria-label="슬래브 매립선배관 실별 구분 및 드레인 트랩 연결 — 크게 보기">
             <img src="work_60.jpg" alt="슬래브 드레인 트랩 연결" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>슬래브 선배관 · 드레인 트랩</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>슬래브 선배관 · 드레인 트랩</span></span><span class="photo-site">현장 기록 · 공공 · SH·LH 대형 단지</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_66.jpg" data-cap="기밀테스트 합격 보온배관·CD관·마감재 단지 대량 반입" data-title="단지 배관 자재 대량 반입" data-stage="골조·선배관" data-date="현장 기록" data-site="공공 · SH·LH 대형 단지" aria-label="기밀테스트 합격 보온배관·CD관·마감재 단지 대량 반입 — 크게 보기">
             <img src="work_66.jpg" alt="단지 배관 자재 대량 반입" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>단지 배관 자재 대량 반입</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>단지 배관 자재 대량 반입</span></span><span class="photo-site">현장 기록 · 공공 · SH·LH 대형 단지</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_64.jpg" data-cap="신축 공공·대규모 다세대 단지 선배관·시스템에어컨 투입 현장" data-title="대규모 공공신축 단지 현장" data-stage="외벽·목조주택" data-date="현장 기록" data-site="공공 · SH·LH 대형 단지" aria-label="신축 공공·대규모 다세대 단지 선배관·시스템에어컨 투입 현장 — 크게 보기">
             <img src="work_64.jpg" alt="신축 공공 다세대 단지 외관" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>대규모 공공신축 단지 현장</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>대규모 공공신축 단지 현장</span></span><span class="photo-site">현장 기록 · 공공 · SH·LH 대형 단지</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_18.jpg" data-cap="대형 현장 천정형 및 멀티 실외기 구축" data-title="대형 멀티 실외기 · 배관 마감" data-stage="실내기·실외기 완공" data-date="현장 기록" data-site="공공 · SH·LH 대형 단지" aria-label="대형 현장 천정형 및 멀티 실외기 구축 — 크게 보기">
             <img src="work_18.jpg" alt="대형 멀티 실외기 구축" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>대형 멀티 실외기 · 배관 마감</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>대형 멀티 실외기 · 배관 마감</span></span><span class="photo-site">현장 기록 · 공공 · SH·LH 대형 단지</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_67.jpg" data-cap="신축 단지 윙바디 트럭·지게차 에어컨 대량 입고 현장" data-title="윙바디 · 지게차 대량 입고" data-stage="실내기·실외기 완공" data-date="현장 기록" data-site="공공 · SH·LH 대형 단지" aria-label="신축 단지 윙바디 트럭·지게차 에어컨 대량 입고 현장 — 크게 보기">
             <img src="work_67.jpg" alt="윙바디 트럭 대량 하역" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>윙바디 · 지게차 대량 입고</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>윙바디 · 지게차 대량 입고</span></span><span class="photo-site">현장 기록 · 공공 · SH·LH 대형 단지</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_68.jpg" data-cap="공공신축 단지 전 세대 납품 에어컨 팔레트 적재 완료" data-title="전 세대 물량 팔레트 납품" data-stage="실내기·실외기 완공" data-date="현장 기록" data-site="공공 · SH·LH 대형 단지" aria-label="공공신축 단지 전 세대 납품 에어컨 팔레트 적재 완료 — 크게 보기">
             <img src="work_68.jpg" alt="전 세대 에어컨 팔레트 적재" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>전 세대 물량 팔레트 납품</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>전 세대 물량 팔레트 납품</span></span><span class="photo-site">현장 기록 · 공공 · SH·LH 대형 단지</span></span>
           </button>
         </div>
       </article>
@@ -1754,43 +1763,43 @@
             <img src="work_24.jpg" alt="목조주택 선배관" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>목조주택 내부 선배관 시공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>목조주택 내부 선배관 시공</span></span><span class="photo-site">현장 기록 · 목조 · 단독 · 전원주택</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_26.jpg" data-cap="단독주택 외벽 타이벡 구간 선배관 인출" data-title="단독주택 외벽 배관 인출" data-stage="외벽·목조주택" data-date="현장 기록" data-site="목조 · 단독 · 전원주택" aria-label="단독주택 외벽 타이벡 구간 선배관 인출 — 크게 보기">
             <img src="work_26.jpg" alt="단독주택 외벽 선배관" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>단독주택 외벽 배관 인출</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>단독주택 외벽 배관 인출</span></span><span class="photo-site">현장 기록 · 목조 · 단독 · 전원주택</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_72.jpg" data-cap="단독·전원주택 신축 현장 외벽 배관 및 시스템에어컨 투입" data-title="단독·전원주택 신축 현장" data-stage="외벽·목조주택" data-date="현장 기록" data-site="목조 · 단독 · 전원주택" aria-label="단독·전원주택 신축 현장 외벽 배관 및 시스템에어컨 투입 — 크게 보기">
             <img src="work_72.jpg" alt="전원주택 신축 현장 외관" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>단독·전원주택 신축 현장</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>단독·전원주택 신축 현장</span></span><span class="photo-site">현장 기록 · 목조 · 단독 · 전원주택</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_23.jpg" data-cap="단독주택 신축 외관 및 공조 완공" data-title="신축 단독주택 공조 완공" data-stage="실내기·실외기 완공" data-date="현장 기록" data-site="목조 · 단독 · 전원주택" aria-label="단독주택 신축 외관 및 공조 완공 — 크게 보기">
             <img src="work_23.jpg" alt="단독주택 공조 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>신축 단독주택 공조 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>신축 단독주택 공조 완공</span></span><span class="photo-site">현장 기록 · 목조 · 단독 · 전원주택</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_25.jpg" data-cap="전원주택 신축 외관 및 시스템에어컨 완공" data-title="전원주택 매립·실외기 완공" data-stage="실내기·실외기 완공" data-date="현장 기록" data-site="목조 · 단독 · 전원주택" aria-label="전원주택 신축 외관 및 시스템에어컨 완공 — 크게 보기">
             <img src="work_25.jpg" alt="전원주택 공조 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>전원주택 매립·실외기 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>전원주택 매립·실외기 완공</span></span><span class="photo-site">현장 기록 · 목조 · 단독 · 전원주택</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_77.jpg" data-cap="고급 단독주택 거실 1WAY 천정형 시스템에어컨 멀티 완공" data-title="고급 단독주택 거실 1WAY 완공" data-stage="실내기·실외기 완공" data-date="현장 기록" data-site="목조 · 단독 · 전원주택" aria-label="고급 단독주택 거실 1WAY 천정형 시스템에어컨 멀티 완공 — 크게 보기">
             <img src="work_77.jpg" alt="고급 주택 1WAY 시스템에어컨" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>고급 단독주택 거실 1WAY 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>고급 단독주택 거실 1WAY 완공</span></span><span class="photo-site">현장 기록 · 목조 · 단독 · 전원주택</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_27.jpg" data-cap="주거 공간 1WAY 천정형 시스템에어컨 설치 완료" data-title="주거 공간 1WAY 천정형 완공" data-stage="실내기·실외기 완공" data-date="현장 기록" data-site="목조 · 단독 · 전원주택" aria-label="주거 공간 1WAY 천정형 시스템에어컨 설치 완료 — 크게 보기">
             <img src="work_27.jpg" alt="주거 공간 1WAY 천정형 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>주거 공간 1WAY 천정형 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>주거 공간 1WAY 천정형 완공</span></span><span class="photo-site">현장 기록 · 목조 · 단독 · 전원주택</span></span>
           </button>
         </div>
       </article>
@@ -1806,31 +1815,31 @@
             <img src="work_31.jpg" alt="상단 랙 실외기 거치" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>상업·창고 랙 실외기 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>상업·창고 랙 실외기 완공</span></span><span class="photo-site">현장 기록 · 상업 · 창고 · 물류</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_32.jpg" data-cap="대형 물류·창고 스탠드형 냉난방기 완공" data-title="물류·창고 대형 스탠드 완공" data-stage="실내기·실외기 완공" data-date="현장 기록" data-site="상업 · 창고 · 물류" aria-label="대형 물류·창고 스탠드형 냉난방기 완공 — 크게 보기">
             <img src="work_32.jpg" alt="창고 스탠드형 냉난방기" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>물류·창고 대형 스탠드 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>물류·창고 대형 스탠드 완공</span></span><span class="photo-site">현장 기록 · 상업 · 창고 · 물류</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_43.jpg" data-cap="상업 건물 대형 2팬 멀티 실외기 다대 일렬 시공" data-title="대형 2팬 멀티 실외기 완공" data-stage="실내기·실외기 완공" data-date="현장 기록" data-site="상업 · 창고 · 물류" aria-label="상업 건물 대형 2팬 멀티 실외기 다대 일렬 시공 — 크게 보기">
             <img src="work_43.jpg" alt="대형 멀티 실외기 설치" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>대형 2팬 멀티 실외기 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>대형 2팬 멀티 실외기 완공</span></span><span class="photo-site">현장 기록 · 상업 · 창고 · 물류</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_44.jpg" data-cap="상업 공간 스탠드형 냉난방기 설치 완공" data-title="상업 공간 스탠드 냉난방기" data-stage="실내기·실외기 완공" data-date="현장 기록" data-site="상업 · 창고 · 물류" aria-label="상업 공간 스탠드형 냉난방기 설치 완공 — 크게 보기">
             <img src="work_44.jpg" alt="상업 공간 스탠드 냉난방기" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>상업 공간 스탠드 냉난방기</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>상업 공간 스탠드 냉난방기</span></span><span class="photo-site">현장 기록 · 상업 · 창고 · 물류</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_28.jpg" data-cap="외벽 전용 앵글 실외기 다대 설치 완료" data-title="외벽 앵글 실외기 설치 완료" data-stage="실내기·실외기 완공" data-date="현장 기록" data-site="상업 · 창고 · 물류" aria-label="외벽 전용 앵글 실외기 다대 설치 완료 — 크게 보기">
             <img src="work_28.jpg" alt="외벽 앵글 실외기 설치" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>외벽 앵글 실외기 설치 완료</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>외벽 앵글 실외기 설치 완료</span></span><span class="photo-site">현장 기록 · 상업 · 창고 · 물류</span></span>
           </button>
         </div>
       </article>
@@ -1846,25 +1855,25 @@
             <img src="work_41.jpg" alt="노출 천정 배관 시공" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>상가 노출 천정 배관 정렬</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>상가 노출 천정 배관 정렬</span></span><span class="photo-site">현장 기록 · 상업 공간 360 카세트 노출배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_42.jpg" data-cap="조명·인테리어와 맞춘 노출배관 및 천정형 에어컨" data-title="노출배관 · 4WAY 깔끔 마감" data-stage="천정·노출배관·점검" data-date="현장 기록" data-site="상업 공간 360 카세트 노출배관" aria-label="조명·인테리어와 맞춘 노출배관 및 천정형 에어컨 — 크게 보기">
             <img src="work_42.jpg" alt="노출배관 천정형 에어컨" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>노출배관 · 4WAY 깔끔 마감</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>노출배관 · 4WAY 깔끔 마감</span></span><span class="photo-site">현장 기록 · 상업 공간 360 카세트 노출배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_70.jpg" data-cap="상업 공간 블랙 노출 천정 360 카세트 및 직선 노출배관 시공" data-title="360 카세트 · 노출배관 정렬" data-stage="천정·노출배관·점검" data-date="현장 기록" data-site="상업 공간 360 카세트 노출배관" aria-label="상업 공간 블랙 노출 천정 360 카세트 및 직선 노출배관 시공 — 크게 보기">
             <img src="work_70.jpg" alt="360 카세트 노출배관 시공" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>360 카세트 · 노출배관 정렬</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>360 카세트 · 노출배관 정렬</span></span><span class="photo-site">현장 기록 · 상업 공간 360 카세트 노출배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_71.jpg" data-cap="원형 360 카세트 노출배관 보온·드레인 깔끔 마감" data-title="원형 360 카세트 노출배관" data-stage="천정·노출배관·점검" data-date="현장 기록" data-site="상업 공간 360 카세트 노출배관" aria-label="원형 360 카세트 노출배관 보온·드레인 깔끔 마감 — 크게 보기">
             <img src="work_71.jpg" alt="360 카세트 노출배관 마감" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>원형 360 카세트 노출배관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>원형 360 카세트 노출배관</span></span><span class="photo-site">현장 기록 · 상업 공간 360 카세트 노출배관</span></span>
           </button>
         </div>
       </article>
@@ -1880,19 +1889,19 @@
             <img src="work_45.jpg" alt="외벽 다발 주름관 선배관" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>외벽 다발 주름관 선배관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>외벽 다발 주름관 선배관</span></span><span class="photo-site">현장 기록 · 외단열 외벽 선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_46.jpg" data-cap="비계 단계 외벽 단열재 수직 매립선배관 및 세대 관통" data-title="외벽 단열재 수직 선배관" data-stage="외벽·목조주택" data-date="현장 기록" data-site="외단열 외벽 선배관" aria-label="비계 단계 외벽 단열재 수직 매립선배관 및 세대 관통 — 크게 보기">
             <img src="work_46.jpg" alt="외벽 단열재 수직 선배관" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>외벽 단열재 수직 선배관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>외벽 단열재 수직 선배관</span></span><span class="photo-site">현장 기록 · 외단열 외벽 선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_53.jpg" data-cap="외단열 세대별 관통 주름관 및 동관 보온 테이핑 마감" data-title="외단열 세대 관통 · 동관 인출" data-stage="외벽·목조주택" data-date="현장 기록" data-site="외단열 외벽 선배관" aria-label="외단열 세대별 관통 주름관 및 동관 보온 테이핑 마감 — 크게 보기">
             <img src="work_53.jpg" alt="외단열 세대 관통 동관 선배관" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>외단열 세대 관통 · 동관 인출</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>외단열 세대 관통 · 동관 인출</span></span><span class="photo-site">현장 기록 · 외단열 외벽 선배관</span></span>
           </button>
         </div>
       </article>
@@ -1908,19 +1917,19 @@
             <img src="work_33.jpg" alt="신축 다세대 현장 외관" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>신축 다세대·오피스텔 현장</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>신축 다세대·오피스텔 현장</span></span><span class="photo-site">현장 기록 · 신축 현장 외관</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_69.jpg" data-cap="도심 신축 다세대·근린생활시설 외부 비계 공정 현장" data-title="도심 신축 다세대 현장" data-stage="외벽·목조주택" data-date="현장 기록" data-site="신축 현장 외관" aria-label="도심 신축 다세대·근린생활시설 외부 비계 공정 현장 — 크게 보기">
             <img src="work_69.jpg" alt="도심 신축 현장 외관" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>도심 신축 다세대 현장</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>도심 신축 다세대 현장</span></span><span class="photo-site">현장 기록 · 신축 현장 외관</span></span>
           </button>
           <button type="button" class="photo" data-cat="ext" data-src="work_76.jpg" data-cap="고급 석재 단독·전원주택 신축 매립배관·시스템에어컨 준공" data-title="고급 석재 단독주택 준공" data-stage="외벽·목조주택" data-date="현장 기록" data-site="신축 현장 외관" aria-label="고급 석재 단독·전원주택 신축 매립배관·시스템에어컨 준공 — 크게 보기">
             <img src="work_76.jpg" alt="고급 석재 단독주택 준공" loading="lazy" decoding="async" />
             <span class="photo-stage">외벽·목조주택</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>고급 석재 단독주택 준공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>고급 석재 단독주택 준공</span></span><span class="photo-site">현장 기록 · 신축 현장 외관</span></span>
           </button>
         </div>
       </article>
@@ -1936,97 +1945,97 @@
             <img src="work_1.jpg" alt="골조 단계 드레인박스 매립선배관" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>벽체 철근 드레인박스 시공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>벽체 철근 드레인박스 시공</span></span><span class="photo-site">현장 기록 · 신축 골조 · 매립선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_2.jpg" data-cap="신축 현장 벽체 매립선배관 수직 정렬" data-title="슬래브·벽체 수직 선배관" data-stage="골조·선배관" data-date="현장 기록" data-site="신축 골조 · 매립선배관" aria-label="신축 현장 벽체 매립선배관 수직 정렬 — 크게 보기">
             <img src="work_2.jpg" alt="벽체 매립선배관 수직 정렬" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>슬래브·벽체 수직 선배관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>슬래브·벽체 수직 선배관</span></span><span class="photo-site">현장 기록 · 신축 골조 · 매립선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_4.jpg" data-cap="분배기 연계 냉매관·보온재 매립 시공" data-title="드레인박스 · 배관 인입 시공" data-stage="골조·선배관" data-date="현장 기록" data-site="신축 골조 · 매립선배관" aria-label="분배기 연계 냉매관·보온재 매립 시공 — 크게 보기">
             <img src="work_4.jpg" alt="분배기 연계 냉매관 매립" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>드레인박스 · 배관 인입 시공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>드레인박스 · 배관 인입 시공</span></span><span class="photo-site">현장 기록 · 신축 골조 · 매립선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_9.jpg" data-cap="신축 현장 골조 단계 선배관 매립 마감" data-title="선배관 고정 · 보호 마감" data-stage="골조·선배관" data-date="현장 기록" data-site="신축 골조 · 매립선배관" aria-label="신축 현장 골조 단계 선배관 매립 마감 — 크게 보기">
             <img src="work_9.jpg" alt="골조 단계 선배관 매립" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>선배관 고정 · 보호 마감</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>선배관 고정 · 보호 마감</span></span><span class="photo-site">현장 기록 · 신축 골조 · 매립선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_29.jpg" data-cap="단열 벽체 매립배관 고정 및 보온 시공" data-title="단열 벽체 수직 매립배관" data-stage="골조·선배관" data-date="현장 기록" data-site="신축 골조 · 매립선배관" aria-label="단열 벽체 매립배관 고정 및 보온 시공 — 크게 보기">
             <img src="work_29.jpg" alt="단열 벽체 매립배관" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>단열 벽체 수직 매립배관</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>단열 벽체 수직 매립배관</span></span><span class="photo-site">현장 기록 · 신축 골조 · 매립선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_48.jpg" data-cap="콘크리트 옹벽 세대 내 매립배관 박스 및 드레인관 수직 매립" data-title="콘크리트 옹벽 매립박스 시공" data-stage="골조·선배관" data-date="현장 기록" data-site="신축 골조 · 매립선배관" aria-label="콘크리트 옹벽 세대 내 매립배관 박스 및 드레인관 수직 매립 — 크게 보기">
             <img src="work_48.jpg" alt="콘크리트 옹벽 매립배관 박스" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>콘크리트 옹벽 매립박스 시공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>콘크리트 옹벽 매립박스 시공</span></span><span class="photo-site">현장 기록 · 신축 골조 · 매립선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_55.jpg" data-cap="콘크리트 벽체 매립박스 및 슬래브 천정 배관 연계 시공" data-title="벽체 박스 · 천정 배관 연계" data-stage="골조·선배관" data-date="현장 기록" data-site="신축 골조 · 매립선배관" aria-label="콘크리트 벽체 매립박스 및 슬래브 천정 배관 연계 시공 — 크게 보기">
             <img src="work_55.jpg" alt="벽체 매립박스 천정 배관" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>벽체 박스 · 천정 배관 연계</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>벽체 박스 · 천정 배관 연계</span></span><span class="photo-site">현장 기록 · 신축 골조 · 매립선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_56.jpg" data-cap="철근 배근 벽체 드레인박스·매립박스 및 PVC 배수관 직결" data-title="철근 벽체 · PVC 드레인 직결" data-stage="골조·선배관" data-date="현장 기록" data-site="신축 골조 · 매립선배관" aria-label="철근 배근 벽체 드레인박스·매립박스 및 PVC 배수관 직결 — 크게 보기">
             <img src="work_56.jpg" alt="철근 벽체 PVC 드레인 연결" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>철근 벽체 · PVC 드레인 직결</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>철근 벽체 · PVC 드레인 직결</span></span><span class="photo-site">현장 기록 · 신축 골조 · 매립선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_58.jpg" data-cap="신축 현장 벽체 매립박스·PVC 드레인 직접 정밀 시공" data-title="현장 벽체 매립배관 정밀 시공" data-stage="골조·선배관" data-date="현장 기록" data-site="신축 골조 · 매립선배관" aria-label="신축 현장 벽체 매립박스·PVC 드레인 직접 정밀 시공 — 크게 보기">
             <img src="work_58.jpg" alt="현장 벽체 매립배관 시공" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>현장 벽체 매립배관 정밀 시공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>현장 벽체 매립배관 정밀 시공</span></span><span class="photo-site">현장 기록 · 신축 골조 · 매립선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_61.jpg" data-cap="철근 벽체 매립박스 몰탈 유입 차단 테이핑 및 입상 드레인 직결" data-title="매립박스 보양 · 입상관 직결" data-stage="골조·선배관" data-date="현장 기록" data-site="신축 골조 · 매립선배관" aria-label="철근 벽체 매립박스 몰탈 유입 차단 테이핑 및 입상 드레인 직결 — 크게 보기">
             <img src="work_61.jpg" alt="매립박스 보양 및 입상관 직결" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>매립박스 보양 · 입상관 직결</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>매립박스 보양 · 입상관 직결</span></span><span class="photo-site">현장 기록 · 신축 골조 · 매립선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="frame" data-src="work_65.jpg" data-cap="알폼 공법 세대별 매립박스·분배함 수직 정렬 및 보양" data-title="알폼 세대 매립박스 정렬" data-stage="골조·선배관" data-date="현장 기록" data-site="신축 골조 · 매립선배관" aria-label="알폼 공법 세대별 매립박스·분배함 수직 정렬 및 보양 — 크게 보기">
             <img src="work_65.jpg" alt="알폼 세대 매립박스 정렬" loading="lazy" decoding="async" />
             <span class="photo-stage">골조·선배관</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>알폼 세대 매립박스 정렬</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>알폼 세대 매립박스 정렬</span></span><span class="photo-site">현장 기록 · 신축 골조 · 매립선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_13.jpg" data-cap="천정 슬래브 냉매·드레인 배관 시공" data-title="천정 슬래브 다배관 시공" data-stage="천정배관·점검" data-date="현장 기록" data-site="신축 골조 · 매립선배관" aria-label="천정 슬래브 냉매·드레인 배관 시공 — 크게 보기">
             <img src="work_13.jpg" alt="천정 슬래브 냉매 배관" loading="lazy" decoding="async" />
             <span class="photo-stage">천정배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>천정 슬래브 다배관 시공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>천정 슬래브 다배관 시공</span></span><span class="photo-site">현장 기록 · 신축 골조 · 매립선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_14.jpg" data-cap="천정형 시스템에어컨 박스 및 배관 연결" data-title="천정 내 실내기 배관 연결" data-stage="천정배관·점검" data-date="현장 기록" data-site="신축 골조 · 매립선배관" aria-label="천정형 시스템에어컨 박스 및 배관 연결 — 크게 보기">
             <img src="work_14.jpg" alt="천정형 시스템에어컨 박스 배관" loading="lazy" decoding="async" />
             <span class="photo-stage">천정배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>천정 내 실내기 배관 연결</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>천정 내 실내기 배관 연결</span></span><span class="photo-site">현장 기록 · 신축 골조 · 매립선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_15.jpg" data-cap="매립배관 천정 인입 및 단열 보온 마감" data-title="배관 보온 · 천정 라인 정리" data-stage="천정배관·점검" data-date="현장 기록" data-site="신축 골조 · 매립선배관" aria-label="매립배관 천정 인입 및 단열 보온 마감 — 크게 보기">
             <img src="work_15.jpg" alt="천정 인입 및 단열 보온" loading="lazy" decoding="async" />
             <span class="photo-stage">천정배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>배관 보온 · 천정 라인 정리</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>배관 보온 · 천정 라인 정리</span></span><span class="photo-site">현장 기록 · 신축 골조 · 매립선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_62.jpg" data-cap="천정 슬래브 냉매 동관 보온 마감·드레인 배관·행거 정밀 고정" data-title="천정 슬래브 보온 · 행거 고정" data-stage="천정·노출배관·점검" data-date="현장 기록" data-site="신축 골조 · 매립선배관" aria-label="천정 슬래브 냉매 동관 보온 마감·드레인 배관·행거 정밀 고정 — 크게 보기">
             <img src="work_62.jpg" alt="천정 슬래브 동관 보온 시공" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>천정 슬래브 보온 · 행거 고정</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>천정 슬래브 보온 · 행거 고정</span></span><span class="photo-site">현장 기록 · 신축 골조 · 매립선배관</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_63.jpg" data-cap="석재 외벽 인출 동관 고·저압 게이지 질소 기밀 테스트" data-title="외벽 동관 고·저압 기밀 점검" data-stage="천정·노출배관·점검" data-date="현장 기록" data-site="신축 골조 · 매립선배관" aria-label="석재 외벽 인출 동관 고·저압 게이지 질소 기밀 테스트 — 크게 보기">
             <img src="work_63.jpg" alt="외벽 인출 동관 기밀 테스트" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>외벽 동관 고·저압 기밀 점검</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>외벽 동관 고·저압 기밀 점검</span></span><span class="photo-site">현장 기록 · 신축 골조 · 매립선배관</span></span>
           </button>
         </div>
       </article>
@@ -2042,25 +2051,25 @@
             <img src="work_16.jpg" alt="천정 배관 및 환기 덕트" loading="lazy" decoding="async" />
             <span class="photo-stage">천정배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>천정 배관 · 덕트 공정 검수</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>천정 배관 · 덕트 공정 검수</span></span><span class="photo-site">현장 기록 · 천정 배관 · 기밀 점검</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_30.jpg" data-cap="매립배관 질소 가압 기밀 압력 게이지 점검" data-title="질소 가압 기밀 압력 테스트" data-stage="천정배관·점검" data-date="현장 기록" data-site="천정 배관 · 기밀 점검" aria-label="매립배관 질소 가압 기밀 압력 게이지 점검 — 크게 보기">
             <img src="work_30.jpg" alt="기밀 압력 게이지 점검" loading="lazy" decoding="async" />
             <span class="photo-stage">천정배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>질소 가압 기밀 압력 테스트</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>질소 가압 기밀 압력 테스트</span></span><span class="photo-site">현장 기록 · 천정 배관 · 기밀 점검</span></span>
           </button>
           <button type="button" class="photo" data-cat="pipe" data-src="work_40.jpg" data-cap="디지털 매니폴드 게이지 · 진공펌프 정밀 진공 작업" data-title="디지털 진공펌프 정밀 작업" data-stage="천정·노출배관·점검" data-date="현장 기록" data-site="천정 배관 · 기밀 점검" aria-label="디지털 매니폴드 게이지 · 진공펌프 정밀 진공 작업 — 크게 보기">
             <img src="work_40.jpg" alt="디지털 진공펌프 작업" loading="lazy" decoding="async" />
             <span class="photo-stage">천정·노출배관·점검</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>디지털 진공펌프 정밀 작업</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>디지털 진공펌프 정밀 작업</span></span><span class="photo-site">현장 기록 · 천정 배관 · 기밀 점검</span></span>
           </button>
           <button type="button" class="photo" data-cat="finish" data-src="work_17.jpg" data-cap="4WAY 천정형 시스템에어컨 최종 마감" data-title="4WAY 천정형 시스템에어컨 완공" data-stage="실내기·실외기 완공" data-date="현장 기록" data-site="천정 배관 · 기밀 점검" aria-label="4WAY 천정형 시스템에어컨 최종 마감 — 크게 보기">
             <img src="work_17.jpg" alt="4WAY 천정형 시스템에어컨 완공" loading="lazy" decoding="async" />
             <span class="photo-stage">실내기·실외기 완공</span>
             <span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg></span>
-            <span class="photo-cap"><i></i><span>4WAY 천정형 시스템에어컨 완공</span></span>
+            <span class="photo-cap"><span class="cap-line"><i></i><span>4WAY 천정형 시스템에어컨 완공</span></span><span class="photo-site">현장 기록 · 천정 배관 · 기밀 점검</span></span>
           </button>
         </div>
       </article>
@@ -2344,6 +2353,8 @@
 
       function apply() {
         var visibleGroups = 0;
+        var wrapEl = doc.getElementById('siteGroups');
+        if (wrapEl) wrapEl.classList.toggle('is-filtered', filter !== 'all');
         groups.forEach(function (g, idx) {
           var items = Array.prototype.slice.call(g.querySelectorAll('.photo'));
           var shown = 0;
