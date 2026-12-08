@@ -243,7 +243,7 @@
     .gallery-stat b{font-size:clamp(36px,4.4vw,50px);font-weight:800;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
     .gallery-stat span{font-size:12px;line-height:1.45;color:var(--body)}
     .filters{display:flex;flex-wrap:wrap;gap:7px;margin-top:clamp(26px,3.6vw,36px)}
-    .filter{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 15px;border:1px solid var(--line-2);border-radius:2px;background:#fff;font-size:12.5px;font-weight:600;color:#41536a;transition:.18s}
+    .filter{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 15px;border:1px solid var(--line-2);border-radius:2px;background:#fff;font-size:12.5px;font-weight:600;color:#41536a;white-space:nowrap;transition:.18s}
     .filter span{font-size:11px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
     .filter:hover{border-color:var(--navy);color:var(--navy)}
     .filter.is-active{background:var(--navy);border-color:var(--navy);color:#fff}
@@ -444,8 +444,9 @@
       .group-head{gap:8px 10px}
       .group-meta{font-size:11px}
       .group-rule{display:none}
-      .filters{gap:6px}
-      .filter{height:38px;padding:0 11px;font-size:11.5px;gap:5px}
+      .filters{flex-wrap:nowrap;gap:6px;overflow-x:auto;padding-bottom:8px;margin-right:calc(-1 * clamp(18px,4vw,40px));padding-right:clamp(18px,4vw,40px);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+      .filters::-webkit-scrollbar{display:none}
+      .filter{flex:none;height:38px;padding:0 12px;font-size:11.5px;gap:5px}
       .filter span{font-size:10px}
       .gallery-stat b{font-size:36px}
       .people{grid-template-columns:1fr}
@@ -464,8 +465,9 @@
       .lb-cap{order:2;font-size:12px;margin-top:0;padding:0 30px}
       .lb-site strong{white-space:normal}
     }
-    @media (max-width:400px){
+    @media (max-width:340px){
       .photo-grid{grid-template-columns:1fr}
+      .site-groups.is-filtered{grid-template-columns:1fr}
     }
     @media (max-width:860px) and (orientation:landscape){
       .hero-shot img{height:300px}
