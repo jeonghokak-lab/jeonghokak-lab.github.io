@@ -389,7 +389,7 @@
       background:radial-gradient(760px 440px at 86% 4%,rgba(2,132,199,.24),transparent 64%),
                  radial-gradient(560px 380px at 6% 100%,rgba(29,78,216,.16),transparent 70%)}
     .shorts .wrap{position:relative;z-index:2}
-    .shorts-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.9vw,22px);margin-top:clamp(32px,4vw,48px);max-width:1000px;margin-left:auto;margin-right:auto}
+    .shorts-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.9vw,22px);margin-top:clamp(32px,4vw,48px)}
     .short-card{position:relative;display:flex;flex-direction:column;min-width:0;border:1px solid rgba(255,255,255,.14);border-radius:4px;background:rgba(255,255,255,.035);overflow:hidden;transition:border-color .22s,transform .22s,box-shadow .25s}
     .short-card:hover,.short-card:focus-visible{border-color:rgba(87,199,245,.62);transform:translateY(-3px);box-shadow:0 22px 44px rgba(0,0,0,.38)}
     .short-thumb{position:relative;display:block;aspect-ratio:9/16;background:#07111F;overflow:hidden}
@@ -413,9 +413,6 @@
     .shorts-channel svg{width:22px;height:22px;flex:none}
     .shorts-channel:hover{background:#fff;border-color:#fff;color:var(--navy)}
     .shorts-note{margin:0;font-size:12px;line-height:1.6;color:rgba(222,233,245,.45);text-align:center}
-    @media (max-width:980px){
-      .shorts-grid{max-width:none}
-    }
     @media (max-width:720px){
       .shorts-grid{grid-template-columns:1fr;gap:12px}
       .short-card{flex-direction:row}
