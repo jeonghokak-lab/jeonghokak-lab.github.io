@@ -40,6 +40,10 @@
     "url": "https://jeonghokak-lab.github.io/",
     "image": "https://jeonghokak-lab.github.io/og-image.jpg",
     "logo": "https://jeonghokak-lab.github.io/logo-cg.png",
+    "sameAs": [
+      "https://www.youtube.com/channel/UCY-NbFfEii4IVGfWqvxmL6w",
+      "https://m.blog.naver.com/cg1266"
+    ],
     "description": "SH 에어컨 매립박스 시공과 LH 에어컨 매립 시공을 전문으로 하는 매립배관·시스템에어컨 시공업체. 수도권·인천 에어컨 매립배관, 서울·경기·인천 신축 매립선배관, 목조주택·단독주택 선배관, 수도권 시스템에어컨, 노출배관을 골조 선배관부터 기밀점검·장비 설치·유지보수까지 책임 시공합니다.",
     "telephone": "+82-10-5267-1266",
     "email": "cg1266@naver.com",
@@ -379,6 +383,55 @@
     .checkpoint li{display:flex;gap:9px;font-size:12.5px;line-height:1.55;color:rgba(240,246,252,.82)}
     .checkpoint svg{flex:none;width:15px;height:15px;margin-top:1px;color:var(--cyan-light)}
 
+    /* ---------- shorts (시공 현장 쇼츠 영상) ---------- */
+    .shorts{background:linear-gradient(180deg,var(--navy-950) 0%,#091728 100%);color:#fff;overflow:hidden;border-top:1px solid rgba(255,255,255,.08)}
+    .shorts::before{content:"";position:absolute;inset:0;pointer-events:none;
+      background:radial-gradient(760px 440px at 86% 4%,rgba(2,132,199,.24),transparent 64%),
+                 radial-gradient(560px 380px at 6% 100%,rgba(29,78,216,.16),transparent 70%)}
+    .shorts .wrap{position:relative;z-index:2}
+    .shorts-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.9vw,22px);margin-top:clamp(32px,4vw,48px);max-width:1000px;margin-left:auto;margin-right:auto}
+    .short-card{position:relative;display:flex;flex-direction:column;min-width:0;border:1px solid rgba(255,255,255,.14);border-radius:4px;background:rgba(255,255,255,.035);overflow:hidden;transition:border-color .22s,transform .22s,box-shadow .25s}
+    .short-card:hover,.short-card:focus-visible{border-color:rgba(87,199,245,.62);transform:translateY(-3px);box-shadow:0 22px 44px rgba(0,0,0,.38)}
+    .short-thumb{position:relative;display:block;aspect-ratio:9/16;background:#07111F;overflow:hidden}
+    .short-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.6,.2,1)}
+    .short-card:hover .short-thumb img{transform:scale(1.035)}
+    .short-thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,15,28,.08) 0%,rgba(6,15,28,0) 30%,rgba(6,15,28,.34) 100%);pointer-events:none}
+    .short-badge{position:absolute;top:12px;left:12px;z-index:2;display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border-radius:2px;background:rgba(6,15,28,.72);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.1em;color:#fff}
+    .short-badge i{width:6px;height:6px;border-radius:50%;background:#FF3B30}
+    .short-play{position:absolute;left:50%;top:50%;z-index:2;display:grid;place-items:center;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(6,15,28,.56);border:1.5px solid rgba(255,255,255,.9);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);color:#fff;transition:background .2s,color .2s,transform .2s}
+    .short-play svg{width:24px;height:24px;margin-left:3px}
+    .short-card:hover .short-play{background:#fff;border-color:#fff;color:var(--navy);transform:scale(1.06)}
+    .short-body{display:flex;flex-direction:column;flex:1;padding:20px 20px 22px}
+    .short-no{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.14em;color:var(--cyan-light)}
+    .short-body h3{margin-top:10px;font-size:clamp(16px,1.45vw,18.5px);font-weight:700;letter-spacing:-.03em;line-height:1.45;color:#fff}
+    .short-body p{margin-top:10px;font-size:13px;line-height:1.8;color:rgba(222,233,245,.64)}
+    .short-more{display:inline-flex;align-items:center;gap:8px;margin-top:auto;padding-top:18px;font-size:12.5px;font-weight:700;letter-spacing:-.01em;color:var(--cyan-light)}
+    .short-more svg{width:14px;height:14px;transition:transform .2s}
+    .short-card:hover .short-more svg{transform:translateX(3px)}
+    .shorts-cta{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:clamp(30px,3.8vw,44px)}
+    .shorts-channel{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 28px;border:1px solid rgba(255,255,255,.3);border-radius:2px;background:rgba(255,255,255,.04);font-size:14px;font-weight:700;letter-spacing:-.01em;color:#fff;transition:background .2s,border-color .2s,color .2s}
+    .shorts-channel svg{width:22px;height:22px;flex:none}
+    .shorts-channel:hover{background:#fff;border-color:#fff;color:var(--navy)}
+    .shorts-note{margin:0;font-size:12px;line-height:1.6;color:rgba(222,233,245,.45);text-align:center}
+    @media (max-width:980px){
+      .shorts-grid{max-width:none}
+    }
+    @media (max-width:720px){
+      .shorts-grid{grid-template-columns:1fr;gap:12px}
+      .short-card{flex-direction:row}
+      .short-thumb{flex:none;width:42%;max-width:190px}
+      .short-body{padding:16px 16px 18px}
+      .short-body h3{font-size:15.5px}
+      .short-body p{font-size:12.5px;line-height:1.75}
+      .short-play{width:48px;height:48px;margin:-24px 0 0 -24px}
+      .short-play svg{width:18px;height:18px}
+      .short-more{padding-top:12px}
+      .shorts-channel{width:100%;padding:0 16px}
+    }
+    @media (max-width:380px){
+      .short-thumb{width:38%}
+    }
+
     /* ---------- gallery ---------- */
     .gallery{background:var(--paper);border-top:1px solid var(--line)}
     .gallery-top{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap}
@@ -685,6 +738,7 @@
       <nav class="nav" id="primaryNav" aria-label="주요 메뉴">
         <a href="#scope">전문분야</a>
         <a href="#process">시공공정</a>
+        <a href="#shorts">쇼츠</a>
         <a href="#gallery">시공사진</a>
         <a href="#projects">시공실적</a>
         <a href="#field">시공지역</a>
@@ -865,6 +919,67 @@
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg><span>디지털 진공 게이지 기록</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg><span>준공 전 시운전 · 사진 인계</span></li>
           </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHORTS -->
+    <section class="section shorts" id="shorts">
+      <div class="wrap">
+        <div class="sec-head on-dark reveal">
+          <p class="sec-tag">FIELD SHORTS</p>
+          <h2>시공 현장 쇼츠 영상</h2>
+          <p>현장에서 바로 찍은 세로형 쇼츠 3편으로 매립배관 시공 순서와 완공 현장을 확인해 보세요. 카드를 누르면 유튜브 '차이' 채널의 쇼츠가 열립니다.</p>
+        </div>
+
+        <div class="shorts-grid">
+          <a class="short-card reveal" href="https://youtube.com/shorts/SHykGUXqwYw" target="_blank" rel="noopener" aria-label="유튜브 쇼츠 보기: 신축 에어컨 매립배관, 아무 데나 맡기시겠습니까? (15초)">
+            <div class="short-thumb">
+              <img src="shorts-1.jpg" alt="철근 배근 현장의 에어컨 매립배관 자재와 배관 — 15초 광고 쇼츠" width="540" height="960" loading="lazy" decoding="async" />
+              <span class="short-badge"><i aria-hidden="true"></i>SHORTS · 0:15</span>
+              <span class="short-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5L8 5.5Z"/></svg></span>
+            </div>
+            <div class="short-body">
+              <span class="short-no">01</span>
+              <h3>신축 에어컨 매립배관, 아무 데나 맡기시겠습니까?</h3>
+              <p>15초로 보는 차이공조. SH·LH 신축 매립배관과 목조주택 선배관, 수도권·인천 현장을 도면 검토부터 시운전까지 책임 시공합니다.</p>
+              <span class="short-more">쇼츠 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+            </div>
+          </a>
+          <a class="short-card reveal" href="https://youtube.com/shorts/2gl8svxioGM" target="_blank" rel="noopener" aria-label="유튜브 쇼츠 보기: 다세대 신축 옥상 매립배관 시공, 101호 라벨부터 25도 시운전까지">
+            <div class="short-thumb">
+              <img src="shorts-2.jpg" alt="다세대 신축 옥상에 일렬로 설치된 실외기 10여 대 완공 전경 쇼츠" width="540" height="960" loading="lazy" decoding="async" />
+              <span class="short-badge"><i aria-hidden="true"></i>SHORTS · 0:25</span>
+              <span class="short-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5L8 5.5Z"/></svg></span>
+            </div>
+            <div class="short-body">
+              <span class="short-no">02</span>
+              <h3>다세대 신축 옥상 매립배관 시공, 101호 라벨부터 25도 시운전까지</h3>
+              <p>101호 세대 라벨과 방수 마감, 테라스 실외기 연결, 옥상 실외기 10여 대 일렬 완공, 도배 후 벽걸이 25도 시운전까지 실제 시공 현장을 담았습니다.</p>
+              <span class="short-more">쇼츠 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+            </div>
+          </a>
+          <a class="short-card reveal" href="https://youtube.com/shorts/lGI1foKf_bo" target="_blank" rel="noopener" aria-label="유튜브 쇼츠 보기: 신축 에어컨 매립배관, 골조부터 완공까지 7단계 시공 순서">
+            <div class="short-thumb">
+              <img src="shorts-3.jpg" alt="철근 배근 골조에 에어컨 선배관을 매립하는 1단계 시공 장면 쇼츠" width="540" height="960" loading="lazy" decoding="async" />
+              <span class="short-badge"><i aria-hidden="true"></i>SHORTS · 0:26</span>
+              <span class="short-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5L8 5.5Z"/></svg></span>
+            </div>
+            <div class="short-body">
+              <span class="short-no">03</span>
+              <h3>신축 에어컨 매립배관, 골조부터 완공까지 7단계 시공 순서</h3>
+              <p>철근 배근 선배관부터 골조 양생 확인, 배관 시공, 질소 기밀 테스트, 도배 후 마감, 실외기·진공 작업까지 7단계 시공 순서를 정리했습니다.</p>
+              <span class="short-more">쇼츠 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+            </div>
+          </a>
+        </div>
+
+        <div class="shorts-cta reveal">
+          <a class="shorts-channel" href="https://www.youtube.com/channel/UCY-NbFfEii4IVGfWqvxmL6w" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="4" fill="#FF0000"/><path d="M10 8.6v6.8l5.8-3.4L10 8.6Z" fill="#fff"/></svg>
+            유튜브 '차이' 채널 보기
+          </a>
+          <p class="shorts-note">쇼츠 3편 모두 유튜브 '차이' 채널에서 보실 수 있습니다.</p>
         </div>
       </div>
     </section>
@@ -2909,6 +3024,7 @@
         <nav class="footer-links" aria-label="하단 메뉴">
           <a href="#scope">전문분야</a>
           <a href="#process">시공공정</a>
+          <a href="#shorts">쇼츠</a>
           <a href="#gallery">시공사진</a>
           <a href="#projects">시공실적</a>
           <a href="#field">시공지역</a>
