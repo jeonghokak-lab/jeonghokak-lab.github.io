@@ -389,7 +389,7 @@
       background:radial-gradient(760px 440px at 86% 4%,rgba(2,132,199,.24),transparent 64%),
                  radial-gradient(560px 380px at 6% 100%,rgba(29,78,216,.16),transparent 70%)}
     .shorts .wrap{position:relative;z-index:2}
-    .shorts-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.9vw,22px);margin-top:clamp(32px,4vw,48px)}
+    .shorts-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,1.6vw,20px);margin-top:clamp(32px,4vw,48px)}
     .short-card{position:relative;display:flex;flex-direction:column;min-width:0;border:1px solid rgba(255,255,255,.14);border-radius:4px;background:rgba(255,255,255,.035);overflow:hidden;transition:border-color .22s,transform .22s,box-shadow .25s}
     .short-card:hover,.short-card:focus-visible{border-color:rgba(87,199,245,.62);transform:translateY(-3px);box-shadow:0 22px 44px rgba(0,0,0,.38)}
     .short-thumb{position:relative;display:block;aspect-ratio:9/16;background:#07111F;overflow:hidden}
@@ -413,6 +413,9 @@
     .shorts-channel svg{width:22px;height:22px;flex:none}
     .shorts-channel:hover{background:#fff;border-color:#fff;color:var(--navy)}
     .shorts-note{margin:0;font-size:12px;line-height:1.6;color:rgba(222,233,245,.45);text-align:center}
+    @media (max-width:980px){
+      .shorts-grid{grid-template-columns:repeat(2,1fr)}
+    }
     @media (max-width:720px){
       .shorts-grid{grid-template-columns:1fr;gap:12px}
       .short-card{flex-direction:row}
@@ -926,7 +929,7 @@
         <div class="sec-head on-dark reveal">
           <p class="sec-tag">FIELD SHORTS</p>
           <h2>시공 현장 쇼츠 영상</h2>
-          <p>현장에서 바로 찍은 세로형 쇼츠 3편으로 매립배관 시공 순서와 완공 현장을 확인해 보세요. 카드를 누르면 유튜브 '차이' 채널의 쇼츠가 열립니다.</p>
+          <p>현장에서 바로 찍은 세로형 쇼츠 4편으로 매립배관 시공 순서와 주택·다세대 완공 현장을 확인해 보세요. 카드를 누르면 유튜브 '차이' 채널의 쇼츠가 열립니다.</p>
         </div>
 
         <div class="shorts-grid">
@@ -969,6 +972,19 @@
               <span class="short-more">쇼츠 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
             </div>
           </a>
+          <a class="short-card reveal" href="https://youtube.com/shorts/A3z1-vdQtQQ" target="_blank" rel="noopener" aria-label="유튜브 쇼츠 보기: 빨간 벽돌 2층 신축 주택, 삼성 1WAY 천정형 시스템에어컨 시공">
+            <div class="short-thumb">
+              <img src="shorts-4.jpg" alt="빨간 벽돌 2층 신축 주택 외관 — 삼성 1WAY 천정형 시스템에어컨 시공 쇼츠" width="540" height="960" loading="lazy" decoding="async" />
+              <span class="short-badge"><i aria-hidden="true"></i>SHORTS · 0:25</span>
+              <span class="short-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5L8 5.5Z"/></svg></span>
+            </div>
+            <div class="short-body">
+              <span class="short-no">04</span>
+              <h3>빨간 벽돌 2층 신축 주택, 삼성 1WAY 천정형 시스템에어컨 시공</h3>
+              <p>아치형 출입구와 우드 천장 라인, 창가 벤치 붙박이장, 실링팬과 통창 두 면이 있는 거실 1WAY 두 대, 조명 켜진 우드 천장 완성 컷까지 실제 시공 현장을 담았습니다.</p>
+              <span class="short-more">쇼츠 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+            </div>
+          </a>
         </div>
 
         <div class="shorts-cta reveal">
@@ -976,7 +992,7 @@
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="4" fill="#FF0000"/><path d="M10 8.6v6.8l5.8-3.4L10 8.6Z" fill="#fff"/></svg>
             유튜브 '차이' 채널 보기
           </a>
-          <p class="shorts-note">쇼츠 3편 모두 유튜브 '차이' 채널에서 보실 수 있습니다.</p>
+          <p class="shorts-note">쇼츠 4편 모두 유튜브 '차이' 채널에서 보실 수 있습니다.</p>
         </div>
       </div>
     </section>
