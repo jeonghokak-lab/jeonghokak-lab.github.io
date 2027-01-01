@@ -389,8 +389,8 @@
       background:radial-gradient(760px 440px at 86% 4%,rgba(2,132,199,.24),transparent 64%),
                  radial-gradient(560px 380px at 6% 100%,rgba(29,78,216,.16),transparent 70%)}
     .shorts .wrap{position:relative;z-index:2}
-    .shorts-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(14px,1.6vw,20px);margin-top:clamp(32px,4vw,48px)}
-    .shorts-grid .short-card{grid-column:span 2}
+    .shorts-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(14px,1.6vw,20px);margin-top:clamp(32px,4vw,48px)}
+    .shorts-grid .short-card{flex:0 1 calc((100% - 3*clamp(14px,1.6vw,20px))/4)}
     .short-card{position:relative;display:flex;flex-direction:column;min-width:0;border:1px solid rgba(255,255,255,.14);border-radius:4px;background:rgba(255,255,255,.035);overflow:hidden;transition:border-color .22s,transform .22s,box-shadow .25s}
     .short-card:hover,.short-card:focus-visible{border-color:rgba(87,199,245,.62);transform:translateY(-3px);box-shadow:0 22px 44px rgba(0,0,0,.38)}
     .short-thumb{position:relative;display:block;aspect-ratio:9/16;background:#07111F;overflow:hidden}
@@ -415,11 +415,11 @@
     .shorts-channel:hover{background:#fff;border-color:#fff;color:var(--navy)}
     .shorts-note{margin:0;font-size:12px;line-height:1.6;color:rgba(222,233,245,.45);text-align:center}
     @media (max-width:980px){
-      .shorts-grid{grid-template-columns:repeat(4,1fr)}
+      .shorts-grid .short-card{flex-basis:calc((100% - clamp(14px,1.6vw,20px))/2)}
     }
     @media (max-width:720px){
-      .shorts-grid{grid-template-columns:1fr;gap:12px}
-      .shorts-grid .short-card{grid-column:auto}
+      .shorts-grid{gap:12px}
+      .shorts-grid .short-card{flex:1 1 100%}
       .short-card{flex-direction:row}
       .short-thumb{flex:none;width:42%;max-width:190px}
       .short-body{padding:16px 16px 18px}
@@ -931,7 +931,7 @@
         <div class="sec-head on-dark reveal">
           <p class="sec-tag">FIELD SHORTS</p>
           <h2>시공 현장 쇼츠 영상</h2>
-          <p>현장에서 바로 찍은 세로형 쇼츠 6편으로 매립배관 시공 순서와 주택·다세대 완공 현장을 확인해 보세요. 카드를 누르면 유튜브 '차이' 채널의 쇼츠가 열립니다.</p>
+          <p>현장에서 바로 찍은 세로형 쇼츠 7편으로 매립배관 시공 순서와 주택·다세대·카페 상업공간 완공 현장을 확인해 보세요. 카드를 누르면 유튜브 '차이' 채널의 쇼츠가 열립니다.</p>
         </div>
 
         <div class="shorts-grid">
@@ -1013,6 +1013,19 @@
               <span class="short-more">쇼츠 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
             </div>
           </a>
+          <a class="short-card reveal" href="https://youtube.com/shorts/Jnz0tE01lEM" target="_blank" rel="noopener" aria-label="유튜브 쇼츠 보기: 4층 벽돌 카페 FOREST, 삼성 무풍 4WAY·1WAY 시스템에어컨 시공 (24초)">
+            <div class="short-thumb">
+              <img src="shorts-7.jpg" alt="4층 벽돌 카페 FOREST MOZZI &amp; COFFEE 외관 — 삼성 무풍 4WAY·1WAY 시스템에어컨 시공 쇼츠" width="540" height="960" loading="lazy" decoding="async" />
+              <span class="short-badge"><i aria-hidden="true"></i>SHORTS · 0:24</span>
+              <span class="short-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5L8 5.5Z"/></svg></span>
+            </div>
+            <div class="short-body">
+              <span class="short-no">07</span>
+              <h3>4층 벽돌 카페 FOREST, 삼성 무풍 4WAY·1WAY 시스템에어컨 시공</h3>
+              <p>3층 빈백 라운지 무풍 4WAY 매립 마감, 2층 메인홀 노출 천정의 무풍 4WAY, 실내 홀 벽면 인접 노출 1WAY, 좁은 골목 삼성 실외기 4대와 에어가이드까지 4층 벽돌 카페 'FOREST MOZZI &amp; COFFEE' 시공 현장을 담았습니다.</p>
+              <span class="short-more">쇼츠 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+            </div>
+          </a>
         </div>
 
         <div class="shorts-cta reveal">
@@ -1020,7 +1033,7 @@
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="4" fill="#FF0000"/><path d="M10 8.6v6.8l5.8-3.4L10 8.6Z" fill="#fff"/></svg>
             유튜브 '차이' 채널 보기
           </a>
-          <p class="shorts-note">쇼츠 6편 모두 유튜브 '차이' 채널에서 보실 수 있습니다.</p>
+          <p class="shorts-note">쇼츠 7편 모두 유튜브 '차이' 채널에서 보실 수 있습니다.</p>
         </div>
       </div>
     </section>
