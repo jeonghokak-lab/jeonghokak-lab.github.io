@@ -414,6 +414,17 @@
     .shorts-channel svg{width:22px;height:22px;flex:none}
     .shorts-channel:hover{background:#fff;border-color:#fff;color:var(--navy)}
     .shorts-note{margin:0;font-size:12px;line-height:1.6;color:rgba(222,233,245,.45);text-align:center}
+    .shorts-tools{display:flex;justify-content:center;margin-top:16px}
+    .shorts-tools-link{display:inline-flex;align-items:center;gap:12px;max-width:100%;padding:11px 18px;border:1px solid rgba(255,255,255,.16);border-radius:2px;background:rgba(255,255,255,.03);font-size:12.5px;font-weight:600;letter-spacing:-.01em;color:rgba(222,233,245,.78);transition:border-color .2s,color .2s,background .2s}
+    .shorts-tools-link .st-tag{flex:none;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.14em;color:var(--cyan-light)}
+    .shorts-tools-link .st-title{min-width:0}
+    .shorts-tools-link svg{flex:none;width:13px;height:13px;transition:transform .2s}
+    .shorts-tools-link:hover{border-color:rgba(87,199,245,.55);background:rgba(255,255,255,.06);color:#fff}
+    .shorts-tools-link:hover svg{transform:translateX(3px)}
+    @media (max-width:720px){
+      .shorts-tools-link{width:100%;justify-content:center;gap:8px;padding:11px 10px;font-size:11.5px}
+      .shorts-tools-link .st-tag{display:none}
+    }
     @media (max-width:980px){
       .shorts-grid .short-card{flex-basis:calc((100% - clamp(14px,1.6vw,20px))/2)}
     }
@@ -1034,6 +1045,14 @@
             유튜브 '차이' 채널 보기
           </a>
           <p class="shorts-note">쇼츠 7편 모두 유튜브 '차이' 채널에서 보실 수 있습니다.</p>
+        </div>
+
+        <div class="shorts-tools reveal">
+          <a class="shorts-tools-link" href="./tools.html">
+            <span class="st-tag">TOOLS &amp; CARE</span>
+            <span class="st-title">현장에서 쓰는 에어컨 관리용품 · 공구 12종 보기</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          </a>
         </div>
       </div>
     </section>
@@ -3084,6 +3103,7 @@
           <a href="#field">시공지역</a>
           <a href="#faq">FAQ</a>
           <a href="#contact">공사의뢰</a>
+          <a href="./tools.html">추천 관리용품·공구</a>
         </nav>
       </div>
       <div class="footer-info">
